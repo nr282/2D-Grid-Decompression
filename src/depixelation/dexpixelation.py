@@ -153,18 +153,6 @@ def calculate_new_grid(new_image,
         for j, val_y in enumerate(y):
             func_quad = calculate_double_integral(func, val_x, val_x + h_x, val_y, val_y + h_y, method="quick")
             u_sol_quad = calculate_double_integral(u_sol, val_x, val_x + h_x, val_y, val_y + h_y, method="quick")
-
-            if func_quad >= 100 or u_sol_quad >= 100:
-
-                import pdb
-                pdb.set_trace()
-
-                raise ValueError(f"Values are too large. "
-                                 f"Val x {val_x}, "
-                                 f"val y {val_y}, "
-                                 f"func {func_quad}, "
-                                 f"u_sol {u_sol_quad}")
-
             new_image[i, j, ch] = func_quad + u_sol_quad
 
     logging.info(f"Finish calculation of the new grid")
