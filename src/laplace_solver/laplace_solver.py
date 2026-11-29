@@ -175,7 +175,7 @@ def calculate_double_integral(func, x_low, x_high, y_low, y_high, method="quick"
         area, error = dblquad(func, x_low, x_high, y_low, y_high, epsrel=1e-1, epsabs=1e-1)
         return area
     elif method == "quick":
-        return func((x_high + x_low) / 2, (y_high + y_low) / 2)
+        return func(x_low, y_low)
 
 
 

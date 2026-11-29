@@ -134,7 +134,8 @@ def depixelation_with_boundary_correction():
     sub_image = img.cv2_image[:M, :N]
     img = Image("pixelated_sub_image", image=sub_image)
     engine = DepixelationEngine("depixelate", 10)
-    new_img_0 = engine.depixelate(img, verification=True)
+    new_image = engine.depixelate(img, verification=True)
+    return new_image
 
 
 def calculate_new_grid(new_image,
@@ -152,6 +153,18 @@ def calculate_new_grid(new_image,
         for j, val_y in enumerate(y):
             func_quad = calculate_double_integral(func, val_x, val_x + h_x, val_y, val_y + h_y, method="quick")
             u_sol_quad = calculate_double_integral(u_sol, val_x, val_x + h_x, val_y, val_y + h_y, method="quick")
+
+            if func_quad >= 100 or u_sol_quad >= 100:
+
+                import pdb
+                pdb.set_trace()
+
+                raise ValueError(f"Values are too large. "
+                                 f"Val x {val_x}, "
+                                 f"val y {val_y}, "
+                                 f"func {func_quad}, "
+                                 f"u_sol {u_sol_quad}")
+
             new_image[i, j, ch] = func_quad + u_sol_quad
 
     logging.info(f"Finish calculation of the new grid")
@@ -172,11 +185,13 @@ class DepixelationEngine(object):
         """
 
         # Frequencies for the transform.
-        M = 20
-        N = 20
+        M = 50
+        N = 50
 
         #Setup spacing
         h=1
+
+
 
         #Setup new grid
         gf = 5
