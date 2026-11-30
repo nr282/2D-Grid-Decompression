@@ -182,6 +182,26 @@ def depixelation_with_boundary_correction_random_data():
     return new_image
 
 
+def depixelation_with_boundary_correction_random_data_multiple():
+    """
+    Goal is to randomize the data to be very complex and see if the
+    decompression techniques work well.
+    """
+
+    name = "pixelated_google_meet_image_of_colin"
+
+    # size of this image is very large.
+    img = Image(name,
+                "pixelated_image.png")
+
+    for i in range(100):
+        M, N = 5, 5
+        sub_image = np.random.randint(0, 255, (M, N, 3))
+        img = Image("pixelated_sub_image", image=sub_image)
+        engine = DepixelationEngine("depixelate", 10)
+        new_image = engine.depixelate(img, verification=True)
+
+
 def calculate_new_grid(new_image,
                        func,
                        u_sol,
