@@ -130,11 +130,55 @@ def depixelation_with_boundary_correction():
     img = Image(name,
                 "pixelated_image.png")
 
-    M, N = 10, 10
+    M, N = 5, 5
     sub_image = img.cv2_image[:M, :N]
     img = Image("pixelated_sub_image", image=sub_image)
     engine = DepixelationEngine("depixelate", 10)
     new_image = engine.depixelate(img, verification=True)
+
+    return new_image
+
+
+def depixelation_with_boundary_correction():
+    """
+    Major set of experiments required to develop image
+    decompression algorithm.
+    """
+
+    name = "pixelated_google_meet_image_of_colin"
+
+    # size of this image is very large.
+    img = Image(name,
+                "pixelated_image.png")
+
+    M, N = 5, 5
+    sub_image = img.cv2_image[M:2*M, N:2*N]
+    img = Image("pixelated_sub_image", image=sub_image)
+    engine = DepixelationEngine("depixelate", 10)
+    new_image = engine.depixelate(img, verification=True)
+
+    return new_image
+
+
+
+def depixelation_with_boundary_correction_random_data():
+    """
+    Goal is to randomize the data to be very complex and see if the
+    decompression techniques work well.
+    """
+
+    name = "pixelated_google_meet_image_of_colin"
+
+    # size of this image is very large.
+    img = Image(name,
+                "pixelated_image.png")
+
+    M, N = 5, 5
+    sub_image = np.random.randint(0, 255, (M, N, 3))
+    img = Image("pixelated_sub_image", image=sub_image)
+    engine = DepixelationEngine("depixelate", 10)
+    new_image = engine.depixelate(img, verification=True)
+
     return new_image
 
 
