@@ -1,5 +1,5 @@
 C:\Users\nr282\PycharmProjects\depiexlation_v2\.venv\Scripts\python.exe "C:/Program Files/JetBrains/PyCharm 2026.2.1/plugins/python-ce/helpers/pycharm/_jb_unittest_runner.py" --path C:\Users\nr282\PycharmProjects\depiexlation_v2\src\depixelation\tests\tests.py
-Testing started at 6:49 PM ...
+Testing started at 8:36 PM ...
 Launching unittests with arguments python -m unittest C:\Users\nr282\PycharmProjects\depiexlation_v2\src\depixelation\tests\tests.py --quiet in C:\Users\nr282\PycharmProjects\depiexlation_v2\src
 
 DEBUG:root:Calculating Integral for Index 0 and index 0
@@ -7,101 +7,26 @@ DEBUG:root:Calculating Integral for Index 0 and index 1
 DEBUG:root:Calculating Integral for Index 0 and index 2
 DEBUG:root:Calculating Integral for Index 0 and index 3
 DEBUG:root:Calculating Integral for Index 0 and index 4
-DEBUG:root:Calculating Integral for Index 0 and index 5
-DEBUG:root:Calculating Integral for Index 0 and index 6
-DEBUG:root:Calculating Integral for Index 0 and index 7
-DEBUG:root:Calculating Integral for Index 0 and index 8
-DEBUG:root:Calculating Integral for Index 0 and index 9
 DEBUG:root:Calculating Integral for Index 1 and index 0
 DEBUG:root:Calculating Integral for Index 1 and index 1
 DEBUG:root:Calculating Integral for Index 1 and index 2
 DEBUG:root:Calculating Integral for Index 1 and index 3
 DEBUG:root:Calculating Integral for Index 1 and index 4
-DEBUG:root:Calculating Integral for Index 1 and index 5
-DEBUG:root:Calculating Integral for Index 1 and index 6
-DEBUG:root:Calculating Integral for Index 1 and index 7
-DEBUG:root:Calculating Integral for Index 1 and index 8
-DEBUG:root:Calculating Integral for Index 1 and index 9
 DEBUG:root:Calculating Integral for Index 2 and index 0
 DEBUG:root:Calculating Integral for Index 2 and index 1
 DEBUG:root:Calculating Integral for Index 2 and index 2
 DEBUG:root:Calculating Integral for Index 2 and index 3
 DEBUG:root:Calculating Integral for Index 2 and index 4
-DEBUG:root:Calculating Integral for Index 2 and index 5
-DEBUG:root:Calculating Integral for Index 2 and index 6
-DEBUG:root:Calculating Integral for Index 2 and index 7
-DEBUG:root:Calculating Integral for Index 2 and index 8
-DEBUG:root:Calculating Integral for Index 2 and index 9
 DEBUG:root:Calculating Integral for Index 3 and index 0
 DEBUG:root:Calculating Integral for Index 3 and index 1
 DEBUG:root:Calculating Integral for Index 3 and index 2
 DEBUG:root:Calculating Integral for Index 3 and index 3
 DEBUG:root:Calculating Integral for Index 3 and index 4
-DEBUG:root:Calculating Integral for Index 3 and index 5
-DEBUG:root:Calculating Integral for Index 3 and index 6
-DEBUG:root:Calculating Integral for Index 3 and index 7
-DEBUG:root:Calculating Integral for Index 3 and index 8
-DEBUG:root:Calculating Integral for Index 3 and index 9
 DEBUG:root:Calculating Integral for Index 4 and index 0
 DEBUG:root:Calculating Integral for Index 4 and index 1
 DEBUG:root:Calculating Integral for Index 4 and index 2
 DEBUG:root:Calculating Integral for Index 4 and index 3
 DEBUG:root:Calculating Integral for Index 4 and index 4
-DEBUG:root:Calculating Integral for Index 4 and index 5
-DEBUG:root:Calculating Integral for Index 4 and index 6
-DEBUG:root:Calculating Integral for Index 4 and index 7
-DEBUG:root:Calculating Integral for Index 4 and index 8
-DEBUG:root:Calculating Integral for Index 4 and index 9
-DEBUG:root:Calculating Integral for Index 5 and index 0
-DEBUG:root:Calculating Integral for Index 5 and index 1
-DEBUG:root:Calculating Integral for Index 5 and index 2
-DEBUG:root:Calculating Integral for Index 5 and index 3
-DEBUG:root:Calculating Integral for Index 5 and index 4
-DEBUG:root:Calculating Integral for Index 5 and index 5
-DEBUG:root:Calculating Integral for Index 5 and index 6
-DEBUG:root:Calculating Integral for Index 5 and index 7
-DEBUG:root:Calculating Integral for Index 5 and index 8
-DEBUG:root:Calculating Integral for Index 5 and index 9
-DEBUG:root:Calculating Integral for Index 6 and index 0
-DEBUG:root:Calculating Integral for Index 6 and index 1
-DEBUG:root:Calculating Integral for Index 6 and index 2
-DEBUG:root:Calculating Integral for Index 6 and index 3
-DEBUG:root:Calculating Integral for Index 6 and index 4
-DEBUG:root:Calculating Integral for Index 6 and index 5
-DEBUG:root:Calculating Integral for Index 6 and index 6
-DEBUG:root:Calculating Integral for Index 6 and index 7
-DEBUG:root:Calculating Integral for Index 6 and index 8
-DEBUG:root:Calculating Integral for Index 6 and index 9
-DEBUG:root:Calculating Integral for Index 7 and index 0
-DEBUG:root:Calculating Integral for Index 7 and index 1
-DEBUG:root:Calculating Integral for Index 7 and index 2
-DEBUG:root:Calculating Integral for Index 7 and index 3
-DEBUG:root:Calculating Integral for Index 7 and index 4
-DEBUG:root:Calculating Integral for Index 7 and index 5
-DEBUG:root:Calculating Integral for Index 7 and index 6
-DEBUG:root:Calculating Integral for Index 7 and index 7
-DEBUG:root:Calculating Integral for Index 7 and index 8
-DEBUG:root:Calculating Integral for Index 7 and index 9
-DEBUG:root:Calculating Integral for Index 8 and index 0
-DEBUG:root:Calculating Integral for Index 8 and index 1
-DEBUG:root:Calculating Integral for Index 8 and index 2
-DEBUG:root:Calculating Integral for Index 8 and index 3
-DEBUG:root:Calculating Integral for Index 8 and index 4
-DEBUG:root:Calculating Integral for Index 8 and index 5
-DEBUG:root:Calculating Integral for Index 8 and index 6
-DEBUG:root:Calculating Integral for Index 8 and index 7
-DEBUG:root:Calculating Integral for Index 8 and index 8
-DEBUG:root:Calculating Integral for Index 8 and index 9
-DEBUG:root:Calculating Integral for Index 9 and index 0
-DEBUG:root:Calculating Integral for Index 9 and index 1
-DEBUG:root:Calculating Integral for Index 9 and index 2
-DEBUG:root:Calculating Integral for Index 9 and index 3
-DEBUG:root:Calculating Integral for Index 9 and index 4
-DEBUG:root:Calculating Integral for Index 9 and index 5
-DEBUG:root:Calculating Integral for Index 9 and index 6
-DEBUG:root:Calculating Integral for Index 9 and index 7
-DEBUG:root:Calculating Integral for Index 9 and index 8
-DEBUG:root:Calculating Integral for Index 9 and index 9
 INFO:root:Calculating the two dimensional integral constrained function.
 INFO:root:Row is provided by: 0
 INFO:root:Row is provided by: 1
@@ -128,584 +53,134 @@ INFO:root:Row is provided by: 21
 INFO:root:Row is provided by: 22
 INFO:root:Row is provided by: 23
 INFO:root:Row is provided by: 24
-INFO:root:Row is provided by: 25
-INFO:root:Row is provided by: 26
-INFO:root:Row is provided by: 27
-INFO:root:Row is provided by: 28
-INFO:root:Row is provided by: 29
-INFO:root:Row is provided by: 30
-INFO:root:Row is provided by: 31
-INFO:root:Row is provided by: 32
-INFO:root:Row is provided by: 33
-INFO:root:Row is provided by: 34
-INFO:root:Row is provided by: 35
-INFO:root:Row is provided by: 36
-INFO:root:Row is provided by: 37
-INFO:root:Row is provided by: 38
-INFO:root:Row is provided by: 39
-INFO:root:Row is provided by: 40
-INFO:root:Row is provided by: 41
-INFO:root:Row is provided by: 42
-INFO:root:Row is provided by: 43
-INFO:root:Row is provided by: 44
-INFO:root:Row is provided by: 45
-INFO:root:Row is provided by: 46
-INFO:root:Row is provided by: 47
-INFO:root:Row is provided by: 48
-INFO:root:Row is provided by: 49
-INFO:root:Row is provided by: 50
-INFO:root:Row is provided by: 51
-INFO:root:Row is provided by: 52
-INFO:root:Row is provided by: 53
-INFO:root:Row is provided by: 54
-INFO:root:Row is provided by: 55
-INFO:root:Row is provided by: 56
-INFO:root:Row is provided by: 57
-INFO:root:Row is provided by: 58
-INFO:root:Row is provided by: 59
-INFO:root:Row is provided by: 60
-INFO:root:Row is provided by: 61
-INFO:root:Row is provided by: 62
-INFO:root:Row is provided by: 63
-INFO:root:Row is provided by: 64
-INFO:root:Row is provided by: 65
-INFO:root:Row is provided by: 66
-INFO:root:Row is provided by: 67
-INFO:root:Row is provided by: 68
-INFO:root:Row is provided by: 69
-INFO:root:Row is provided by: 70
-INFO:root:Row is provided by: 71
-INFO:root:Row is provided by: 72
-INFO:root:Row is provided by: 73
-INFO:root:Row is provided by: 74
-INFO:root:Row is provided by: 75
-INFO:root:Row is provided by: 76
-INFO:root:Row is provided by: 77
-INFO:root:Row is provided by: 78
-INFO:root:Row is provided by: 79
-INFO:root:Row is provided by: 80
-INFO:root:Row is provided by: 81
-INFO:root:Row is provided by: 82
-INFO:root:Row is provided by: 83
-INFO:root:Row is provided by: 84
-INFO:root:Row is provided by: 85
-INFO:root:Row is provided by: 86
-INFO:root:Row is provided by: 87
-INFO:root:Row is provided by: 88
-INFO:root:Row is provided by: 89
-INFO:root:Row is provided by: 90
-INFO:root:Row is provided by: 91
-INFO:root:Row is provided by: 92
-INFO:root:Row is provided by: 93
-INFO:root:Row is provided by: 94
-INFO:root:Row is provided by: 95
-INFO:root:Row is provided by: 96
-INFO:root:Row is provided by: 97
-INFO:root:Row is provided by: 98
-INFO:root:Row is provided by: 99
 INFO:root:Solving the linear system.
 Grid Cell I: 0 and J: 0
-Calculated Integral: 0.6898054526249658
-Actual Integral: 0.6898054526249666
-Error:  7.771561172376096e-16
+Calculated Integral: 0.36278914689142155
+Actual Integral: 0.3627891468914015
+Error:  2.0039525594484076e-14
 Grid Cell I: 0 and J: 1
-Calculated Integral: 0.6898054526249676
-Actual Integral: 0.6898054526249666
-Error:  9.992007221626409e-16
+Calculated Integral: 0.36278914689141106
+Actual Integral: 0.3627891468914015
+Error:  9.547918011776346e-15
 Grid Cell I: 0 and J: 2
-Calculated Integral: 0.6898054526249677
-Actual Integral: 0.6898054526249666
-Error:  1.1102230246251565e-15
+Calculated Integral: 0.3627891468914119
+Actual Integral: 0.3627891468914015
+Error:  1.0380585280245214e-14
 Grid Cell I: 0 and J: 3
-Calculated Integral: 0.6898054526249688
-Actual Integral: 0.6898054526249666
-Error:  2.220446049250313e-15
+Calculated Integral: 0.36278914689141106
+Actual Integral: 0.3627891468914015
+Error:  9.547918011776346e-15
 Grid Cell I: 0 and J: 4
-Calculated Integral: 0.6898054526249664
-Actual Integral: 0.6898054526249666
-Error:  2.220446049250313e-16
-Grid Cell I: 0 and J: 5
-Calculated Integral: 0.6898054526249665
-Actual Integral: 0.6898054526249666
-Error:  1.1102230246251565e-16
-Grid Cell I: 0 and J: 6
-Calculated Integral: 0.6898054526249686
-Actual Integral: 0.6898054526249666
-Error:  1.9984014443252818e-15
-Grid Cell I: 0 and J: 7
-Calculated Integral: 0.6898054526249675
-Actual Integral: 0.6898054526249666
-Error:  8.881784197001252e-16
-Grid Cell I: 0 and J: 8
-Calculated Integral: 0.6898054526249673
-Actual Integral: 0.6898054526249666
-Error:  6.661338147750939e-16
-Grid Cell I: 0 and J: 9
-Calculated Integral: 0.6898054526249661
-Actual Integral: 0.6898054526249666
-Error:  5.551115123125783e-16
+Calculated Integral: 0.3627891468914215
+Actual Integral: 0.3627891468914015
+Error:  1.9984014443252818e-14
 Grid Cell I: 1 and J: 0
-Calculated Integral: -2.9493768538557674e-14
-Actual Integral: -2.842170943040401e-14
-Error:  1.0720591081536668e-15
+Calculated Integral: -2.0380398757513518e-14
+Actual Integral: -1.4210854715202004e-14
+Error:  6.1695440423115144e-15
 Grid Cell I: 1 and J: 1
-Calculated Integral: -2.97088742495788e-14
-Actual Integral: -2.842170943040401e-14
-Error:  1.2871648191747909e-15
+Calculated Integral: -2.0295397307190655e-14
+Actual Integral: -1.4210854715202004e-14
+Error:  6.084542591988651e-15
 Grid Cell I: 1 and J: 2
-Calculated Integral: -3.171421458780799e-14
-Actual Integral: -2.842170943040401e-14
-Error:  3.29250515740398e-15
+Calculated Integral: -1.9778449711349566e-14
+Actual Integral: -1.4210854715202004e-14
+Error:  5.567594996147562e-15
 Grid Cell I: 1 and J: 3
-Calculated Integral: -3.222769273669712e-14
-Actual Integral: -2.842170943040401e-14
-Error:  3.805983306293115e-15
+Calculated Integral: -2.0142741641304696e-14
+Actual Integral: -1.4210854715202004e-14
+Error:  5.931886926102692e-15
 Grid Cell I: 1 and J: 4
-Calculated Integral: -3.061093045708674e-14
-Actual Integral: -2.842170943040401e-14
-Error:  2.1892210266827306e-15
-Grid Cell I: 1 and J: 5
-Calculated Integral: -3.023623018627575e-14
-Actual Integral: -2.842170943040401e-14
-Error:  1.8145207558717402e-15
-Grid Cell I: 1 and J: 6
-Calculated Integral: -3.295801132008336e-14
-Actual Integral: -2.842170943040401e-14
-Error:  4.5363018896793506e-15
-Grid Cell I: 1 and J: 7
-Calculated Integral: -3.17506437808035e-14
-Actual Integral: -2.842170943040401e-14
-Error:  3.328934350399493e-15
-Grid Cell I: 1 and J: 8
-Calculated Integral: -3.012520788381323e-14
-Actual Integral: -2.842170943040401e-14
-Error:  1.7034984534092246e-15
-Grid Cell I: 1 and J: 9
-Calculated Integral: -2.9738364548670404e-14
-Actual Integral: -2.842170943040401e-14
-Error:  1.3166551182663966e-15
+Calculated Integral: -2.0228610453365548e-14
+Actual Integral: -1.4210854715202004e-14
+Error:  6.017755738163544e-15
 Grid Cell I: 2 and J: 0
-Calculated Integral: -1.3438035406654336e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  7.728193085476676e-16
+Calculated Integral: 1.0386656812411132e-15
+Actual Integral: 0.0
+Error:  1.0386656812411132e-15
 Grid Cell I: 2 and J: 1
-Calculated Integral: -1.1625683055127567e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.5851716600744368e-15
+Calculated Integral: 2.082535532910157e-15
+Actual Integral: 0.0
+Error:  2.082535532910157e-15
 Grid Cell I: 2 and J: 2
-Calculated Integral: -1.208018060583349e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.1306741093685133e-15
+Calculated Integral: 1.6822480908285087e-15
+Actual Integral: 0.0
+Error:  1.6822480908285087e-15
 Grid Cell I: 2 and J: 3
-Calculated Integral: -1.1609203182105787e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.6016515330962164e-15
+Calculated Integral: 2.1337098754514727e-15
+Actual Integral: 0.0
+Error:  2.1337098754514727e-15
 Grid Cell I: 2 and J: 4
-Calculated Integral: -8.608565249534905e-15
-Actual Integral: -1.4210854715202004e-14
-Error:  5.6022894656670985e-15
-Grid Cell I: 2 and J: 5
-Calculated Integral: -9.36967517461973e-15
-Actual Integral: -1.4210854715202004e-14
-Error:  4.8411795405822744e-15
-Grid Cell I: 2 and J: 6
-Calculated Integral: -1.1771399827109619e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.439454888092385e-15
-Grid Cell I: 2 and J: 7
-Calculated Integral: -1.266434873636868e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.5465059788333235e-15
-Grid Cell I: 2 and J: 8
-Calculated Integral: -1.1711118186319425e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.499736528882579e-15
-Grid Cell I: 2 and J: 9
-Calculated Integral: -1.3570741752566562e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  6.401129626354418e-16
+Calculated Integral: 1.128437621122913e-15
+Actual Integral: 0.0
+Error:  1.128437621122913e-15
 Grid Cell I: 3 and J: 0
-Calculated Integral: 2.951198313505543e-16
+Calculated Integral: -6.116634976294222e-15
 Actual Integral: 0.0
-Error:  2.951198313505543e-16
+Error:  6.116634976294222e-15
 Grid Cell I: 3 and J: 1
-Calculated Integral: 6.186457596202288e-16
+Calculated Integral: -5.940560543482576e-15
 Actual Integral: 0.0
-Error:  6.186457596202288e-16
+Error:  5.940560543482576e-15
 Grid Cell I: 3 and J: 2
-Calculated Integral: -6.249341322206448e-16
+Calculated Integral: -5.502542865798432e-15
 Actual Integral: 0.0
-Error:  6.249341322206448e-16
+Error:  5.502542865798432e-15
 Grid Cell I: 3 and J: 3
-Calculated Integral: -7.899497028729385e-16
+Calculated Integral: -5.856426454897701e-15
 Actual Integral: 0.0
-Error:  7.899497028729385e-16
+Error:  5.856426454897701e-15
 Grid Cell I: 3 and J: 4
-Calculated Integral: 1.7661653389788867e-16
+Calculated Integral: -6.0168883764255554e-15
 Actual Integral: 0.0
-Error:  1.7661653389788867e-16
-Grid Cell I: 3 and J: 5
-Calculated Integral: -9.996344030316351e-17
-Actual Integral: 0.0
-Error:  9.996344030316351e-17
-Grid Cell I: 3 and J: 6
-Calculated Integral: -1.2468324983583301e-15
-Actual Integral: 0.0
-Error:  1.2468324983583301e-15
-Grid Cell I: 3 and J: 7
-Calculated Integral: -6.658085541233483e-16
-Actual Integral: 0.0
-Error:  6.658085541233483e-16
-Grid Cell I: 3 and J: 8
-Calculated Integral: 5.492568205811565e-16
-Actual Integral: 0.0
-Error:  5.492568205811565e-16
-Grid Cell I: 3 and J: 9
-Calculated Integral: 3.447762908503904e-17
-Actual Integral: 0.0
-Error:  3.447762908503904e-17
+Error:  6.0168883764255554e-15
 Grid Cell I: 4 and J: 0
-Calculated Integral: -3.903534396762498e-16
-Actual Integral: 0.0
-Error:  3.903534396762498e-16
+Calculated Integral: 0.36278914689150665
+Actual Integral: 0.3627891468914868
+Error:  1.9872992140790302e-14
 Grid Cell I: 4 and J: 1
-Calculated Integral: 1.931262224794117e-15
-Actual Integral: 0.0
-Error:  1.931262224794117e-15
+Calculated Integral: 0.3627891468914962
+Actual Integral: 0.3627891468914868
+Error:  9.43689570931383e-15
 Grid Cell I: 4 and J: 2
-Calculated Integral: 3.2837773299154716e-16
-Actual Integral: 0.0
-Error:  3.2837773299154716e-16
+Calculated Integral: 0.3627891468914968
+Actual Integral: 0.3627891468914868
+Error:  1.0047518372857667e-14
 Grid Cell I: 4 and J: 3
-Calculated Integral: 1.5197803952815558e-16
-Actual Integral: 0.0
-Error:  1.5197803952815558e-16
+Calculated Integral: 0.3627891468914962
+Actual Integral: 0.3627891468914868
+Error:  9.43689570931383e-15
 Grid Cell I: 4 and J: 4
-Calculated Integral: -3.94920641327845e-17
-Actual Integral: 0.0
-Error:  3.94920641327845e-17
-Grid Cell I: 4 and J: 5
-Calculated Integral: -5.44025545098914e-16
-Actual Integral: 0.0
-Error:  5.44025545098914e-16
-Grid Cell I: 4 and J: 6
-Calculated Integral: 3.454268121538817e-16
-Actual Integral: 0.0
-Error:  3.454268121538817e-16
-Grid Cell I: 4 and J: 7
-Calculated Integral: 6.841315708383533e-17
-Actual Integral: 0.0
-Error:  6.841315708383533e-17
-Grid Cell I: 4 and J: 8
-Calculated Integral: 1.819182825213428e-15
-Actual Integral: 0.0
-Error:  1.819182825213428e-15
-Grid Cell I: 4 and J: 9
-Calculated Integral: -2.714842239903703e-16
-Actual Integral: 0.0
-Error:  2.714842239903703e-16
-Grid Cell I: 5 and J: 0
-Calculated Integral: 1.4670353148428517e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  4.594984332265128e-16
-Grid Cell I: 5 and J: 1
-Calculated Integral: 1.6820664869646174e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  2.60981015444417e-15
-Grid Cell I: 5 and J: 2
-Calculated Integral: 1.504376592915968e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  8.329112139576766e-16
-Grid Cell I: 5 and J: 3
-Calculated Integral: 1.4749161093841057e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  5.38306378639053e-16
-Grid Cell I: 5 and J: 4
-Calculated Integral: 1.4289459372707203e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  7.860465750519907e-17
-Grid Cell I: 5 and J: 5
-Calculated Integral: 1.4322093858099016e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  1.1123914289701275e-16
-Grid Cell I: 5 and J: 6
-Calculated Integral: 1.5095346847515678e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  8.844921323136745e-16
-Grid Cell I: 5 and J: 7
-Calculated Integral: 1.5166470510030727e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  9.556157948287236e-16
-Grid Cell I: 5 and J: 8
-Calculated Integral: 1.6786458291104256e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  2.575603575902252e-15
-Grid Cell I: 5 and J: 9
-Calculated Integral: 1.4579618979118636e-14
-Actual Integral: 1.4210854715202004e-14
-Error:  3.687642639166322e-16
-Grid Cell I: 6 and J: 0
-Calculated Integral: -1.938553484404082e-16
-Actual Integral: 0.0
-Error:  1.938553484404082e-16
-Grid Cell I: 6 and J: 1
-Calculated Integral: 2.3071822230491534e-16
-Actual Integral: 0.0
-Error:  2.3071822230491534e-16
-Grid Cell I: 6 and J: 2
-Calculated Integral: -1.5679731818485365e-15
-Actual Integral: 0.0
-Error:  1.5679731818485365e-15
-Grid Cell I: 6 and J: 3
-Calculated Integral: -1.4972832002024816e-15
-Actual Integral: 0.0
-Error:  1.4972832002024816e-15
-Grid Cell I: 6 and J: 4
-Calculated Integral: -9.091035216290955e-16
-Actual Integral: 0.0
-Error:  9.091035216290955e-16
-Grid Cell I: 6 and J: 5
-Calculated Integral: -1.0021280680283517e-15
-Actual Integral: 0.0
-Error:  1.0021280680283517e-15
-Grid Cell I: 6 and J: 6
-Calculated Integral: -1.789258845252828e-15
-Actual Integral: 0.0
-Error:  1.789258845252828e-15
-Grid Cell I: 6 and J: 7
-Calculated Integral: -1.5827183313943394e-15
-Actual Integral: 0.0
-Error:  1.5827183313943394e-15
-Grid Cell I: 6 and J: 8
-Calculated Integral: -3.327416467358013e-16
-Actual Integral: 0.0
-Error:  3.327416467358013e-16
-Grid Cell I: 6 and J: 9
-Calculated Integral: -3.877106968808164e-16
-Actual Integral: 0.0
-Error:  3.877106968808164e-16
-Grid Cell I: 7 and J: 0
-Calculated Integral: -1.3399004128444858e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  8.118505867571457e-16
-Grid Cell I: 7 and J: 1
-Calculated Integral: -1.1574075031717257e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.6367796834847468e-15
-Grid Cell I: 7 and J: 2
-Calculated Integral: -1.1965255175550027e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.2455995396519768e-15
-Grid Cell I: 7 and J: 3
-Calculated Integral: -1.1543283690018669e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.667571025183335e-15
-Grid Cell I: 7 and J: 4
-Calculated Integral: -8.975025583835006e-15
-Actual Integral: -1.4210854715202004e-14
-Error:  5.235829131366998e-15
-Grid Cell I: 7 and J: 5
-Calculated Integral: -8.75775146846891e-15
-Actual Integral: -1.4210854715202004e-14
-Error:  5.453103246733093e-15
-Grid Cell I: 7 and J: 6
-Calculated Integral: -1.1966122537288015e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.2447321779139884e-15
-Grid Cell I: 7 and J: 7
-Calculated Integral: -1.2105767777104148e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.1050869380978554e-15
-Grid Cell I: 7 and J: 8
-Calculated Integral: -1.1493410390084335e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.7174443251176683e-15
-Grid Cell I: 7 and J: 9
-Calculated Integral: -1.3403774618003794e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  8.070800971982095e-16
-Grid Cell I: 8 and J: 0
-Calculated Integral: -3.0182453758520467e-14
-Actual Integral: -2.842170943040401e-14
-Error:  1.7607443281164592e-15
-Grid Cell I: 8 and J: 1
-Calculated Integral: -3.052245955981192e-14
-Actual Integral: -2.842170943040401e-14
-Error:  2.1007501294079134e-15
-Grid Cell I: 8 and J: 2
-Calculated Integral: -3.283137650633705e-14
-Actual Integral: -2.842170943040401e-14
-Error:  4.409667075933044e-15
-Grid Cell I: 8 and J: 3
-Calculated Integral: -3.330495601527872e-14
-Actual Integral: -2.842170943040401e-14
-Error:  4.883246584874712e-15
-Grid Cell I: 8 and J: 4
-Calculated Integral: -3.059358322232697e-14
-Actual Integral: -2.842170943040401e-14
-Error:  2.1718737919229625e-15
-Grid Cell I: 8 and J: 5
-Calculated Integral: -3.0156432906380815e-14
-Actual Integral: -2.842170943040401e-14
-Error:  1.734723475976807e-15
-Grid Cell I: 8 and J: 6
-Calculated Integral: -3.343506027597698e-14
-Actual Integral: -2.842170943040401e-14
-Error:  5.0133508455729725e-15
-Grid Cell I: 8 and J: 7
-Calculated Integral: -3.207677179428714e-14
-Actual Integral: -2.842170943040401e-14
-Error:  3.6550623638831325e-15
-Grid Cell I: 8 and J: 8
-Calculated Integral: -3.077225974035258e-14
-Actual Integral: -2.842170943040401e-14
-Error:  2.3505503099485736e-15
-Grid Cell I: 8 and J: 9
-Calculated Integral: -3.06438902031303e-14
-Actual Integral: -2.842170943040401e-14
-Error:  2.22218077272629e-15
-Grid Cell I: 9 and J: 0
-Calculated Integral: 0.6898054526249232
-Actual Integral: 0.689805452624924
-Error:  7.771561172376096e-16
-Grid Cell I: 9 and J: 1
-Calculated Integral: 0.6898054526249251
-Actual Integral: 0.689805452624924
-Error:  1.1102230246251565e-15
-Grid Cell I: 9 and J: 2
-Calculated Integral: 0.6898054526249251
-Actual Integral: 0.689805452624924
-Error:  1.1102230246251565e-15
-Grid Cell I: 9 and J: 3
-Calculated Integral: 0.689805452624926
-Actual Integral: 0.689805452624924
-Error:  1.9984014443252818e-15
-Grid Cell I: 9 and J: 4
-Calculated Integral: 0.6898054526249242
-Actual Integral: 0.689805452624924
-Error:  2.220446049250313e-16
-Grid Cell I: 9 and J: 5
-Calculated Integral: 0.6898054526249239
-Actual Integral: 0.689805452624924
-Error:  1.1102230246251565e-16
-Grid Cell I: 9 and J: 6
-Calculated Integral: 0.6898054526249263
-Actual Integral: 0.689805452624924
-Error:  2.3314683517128287e-15
-Grid Cell I: 9 and J: 7
-Calculated Integral: 0.6898054526249248
-Actual Integral: 0.689805452624924
-Error:  7.771561172376096e-16
-Grid Cell I: 9 and J: 8
-Calculated Integral: 0.6898054526249244
-Actual Integral: 0.689805452624924
-Error:  4.440892098500626e-16
-Grid Cell I: 9 and J: 9
 INFO:root:Calculation of the new grid
-Calculated Integral: 0.6898054526249237
-Actual Integral: 0.689805452624924
-Error:  3.3306690738754696e-16
+Calculated Integral: 0.36278914689150676
+Actual Integral: 0.3627891468914868
+Error:  1.9984014443252818e-14
 INFO:root:Finish calculation of the new grid
 DEBUG:root:Calculating Integral for Index 0 and index 0
 DEBUG:root:Calculating Integral for Index 0 and index 1
 DEBUG:root:Calculating Integral for Index 0 and index 2
 DEBUG:root:Calculating Integral for Index 0 and index 3
 DEBUG:root:Calculating Integral for Index 0 and index 4
-DEBUG:root:Calculating Integral for Index 0 and index 5
-DEBUG:root:Calculating Integral for Index 0 and index 6
-DEBUG:root:Calculating Integral for Index 0 and index 7
-DEBUG:root:Calculating Integral for Index 0 and index 8
-DEBUG:root:Calculating Integral for Index 0 and index 9
 DEBUG:root:Calculating Integral for Index 1 and index 0
 DEBUG:root:Calculating Integral for Index 1 and index 1
 DEBUG:root:Calculating Integral for Index 1 and index 2
 DEBUG:root:Calculating Integral for Index 1 and index 3
 DEBUG:root:Calculating Integral for Index 1 and index 4
-DEBUG:root:Calculating Integral for Index 1 and index 5
-DEBUG:root:Calculating Integral for Index 1 and index 6
-DEBUG:root:Calculating Integral for Index 1 and index 7
-DEBUG:root:Calculating Integral for Index 1 and index 8
-DEBUG:root:Calculating Integral for Index 1 and index 9
 DEBUG:root:Calculating Integral for Index 2 and index 0
 DEBUG:root:Calculating Integral for Index 2 and index 1
 DEBUG:root:Calculating Integral for Index 2 and index 2
 DEBUG:root:Calculating Integral for Index 2 and index 3
 DEBUG:root:Calculating Integral for Index 2 and index 4
-DEBUG:root:Calculating Integral for Index 2 and index 5
-DEBUG:root:Calculating Integral for Index 2 and index 6
-DEBUG:root:Calculating Integral for Index 2 and index 7
-DEBUG:root:Calculating Integral for Index 2 and index 8
-DEBUG:root:Calculating Integral for Index 2 and index 9
 DEBUG:root:Calculating Integral for Index 3 and index 0
 DEBUG:root:Calculating Integral for Index 3 and index 1
 DEBUG:root:Calculating Integral for Index 3 and index 2
 DEBUG:root:Calculating Integral for Index 3 and index 3
 DEBUG:root:Calculating Integral for Index 3 and index 4
-DEBUG:root:Calculating Integral for Index 3 and index 5
-DEBUG:root:Calculating Integral for Index 3 and index 6
-DEBUG:root:Calculating Integral for Index 3 and index 7
-DEBUG:root:Calculating Integral for Index 3 and index 8
-DEBUG:root:Calculating Integral for Index 3 and index 9
 DEBUG:root:Calculating Integral for Index 4 and index 0
 DEBUG:root:Calculating Integral for Index 4 and index 1
 DEBUG:root:Calculating Integral for Index 4 and index 2
 DEBUG:root:Calculating Integral for Index 4 and index 3
 DEBUG:root:Calculating Integral for Index 4 and index 4
-DEBUG:root:Calculating Integral for Index 4 and index 5
-DEBUG:root:Calculating Integral for Index 4 and index 6
-DEBUG:root:Calculating Integral for Index 4 and index 7
-DEBUG:root:Calculating Integral for Index 4 and index 8
-DEBUG:root:Calculating Integral for Index 4 and index 9
-DEBUG:root:Calculating Integral for Index 5 and index 0
-DEBUG:root:Calculating Integral for Index 5 and index 1
-DEBUG:root:Calculating Integral for Index 5 and index 2
-DEBUG:root:Calculating Integral for Index 5 and index 3
-DEBUG:root:Calculating Integral for Index 5 and index 4
-DEBUG:root:Calculating Integral for Index 5 and index 5
-DEBUG:root:Calculating Integral for Index 5 and index 6
-DEBUG:root:Calculating Integral for Index 5 and index 7
-DEBUG:root:Calculating Integral for Index 5 and index 8
-DEBUG:root:Calculating Integral for Index 5 and index 9
-DEBUG:root:Calculating Integral for Index 6 and index 0
-DEBUG:root:Calculating Integral for Index 6 and index 1
-DEBUG:root:Calculating Integral for Index 6 and index 2
-DEBUG:root:Calculating Integral for Index 6 and index 3
-DEBUG:root:Calculating Integral for Index 6 and index 4
-DEBUG:root:Calculating Integral for Index 6 and index 5
-DEBUG:root:Calculating Integral for Index 6 and index 6
-DEBUG:root:Calculating Integral for Index 6 and index 7
-DEBUG:root:Calculating Integral for Index 6 and index 8
-DEBUG:root:Calculating Integral for Index 6 and index 9
-DEBUG:root:Calculating Integral for Index 7 and index 0
-DEBUG:root:Calculating Integral for Index 7 and index 1
-DEBUG:root:Calculating Integral for Index 7 and index 2
-DEBUG:root:Calculating Integral for Index 7 and index 3
-DEBUG:root:Calculating Integral for Index 7 and index 4
-DEBUG:root:Calculating Integral for Index 7 and index 5
-DEBUG:root:Calculating Integral for Index 7 and index 6
-DEBUG:root:Calculating Integral for Index 7 and index 7
-DEBUG:root:Calculating Integral for Index 7 and index 8
-DEBUG:root:Calculating Integral for Index 7 and index 9
-DEBUG:root:Calculating Integral for Index 8 and index 0
-DEBUG:root:Calculating Integral for Index 8 and index 1
-DEBUG:root:Calculating Integral for Index 8 and index 2
-DEBUG:root:Calculating Integral for Index 8 and index 3
-DEBUG:root:Calculating Integral for Index 8 and index 4
-DEBUG:root:Calculating Integral for Index 8 and index 5
-DEBUG:root:Calculating Integral for Index 8 and index 6
-DEBUG:root:Calculating Integral for Index 8 and index 7
-DEBUG:root:Calculating Integral for Index 8 and index 8
-DEBUG:root:Calculating Integral for Index 8 and index 9
-DEBUG:root:Calculating Integral for Index 9 and index 0
-DEBUG:root:Calculating Integral for Index 9 and index 1
-DEBUG:root:Calculating Integral for Index 9 and index 2
-DEBUG:root:Calculating Integral for Index 9 and index 3
-DEBUG:root:Calculating Integral for Index 9 and index 4
-DEBUG:root:Calculating Integral for Index 9 and index 5
-DEBUG:root:Calculating Integral for Index 9 and index 6
-DEBUG:root:Calculating Integral for Index 9 and index 7
-DEBUG:root:Calculating Integral for Index 9 and index 8
-DEBUG:root:Calculating Integral for Index 9 and index 9
 INFO:root:Calculating the two dimensional integral constrained function.
 INFO:root:Row is provided by: 0
 INFO:root:Row is provided by: 1
@@ -732,584 +207,134 @@ INFO:root:Row is provided by: 21
 INFO:root:Row is provided by: 22
 INFO:root:Row is provided by: 23
 INFO:root:Row is provided by: 24
-INFO:root:Row is provided by: 25
-INFO:root:Row is provided by: 26
-INFO:root:Row is provided by: 27
-INFO:root:Row is provided by: 28
-INFO:root:Row is provided by: 29
-INFO:root:Row is provided by: 30
-INFO:root:Row is provided by: 31
-INFO:root:Row is provided by: 32
-INFO:root:Row is provided by: 33
-INFO:root:Row is provided by: 34
-INFO:root:Row is provided by: 35
-INFO:root:Row is provided by: 36
-INFO:root:Row is provided by: 37
-INFO:root:Row is provided by: 38
-INFO:root:Row is provided by: 39
-INFO:root:Row is provided by: 40
-INFO:root:Row is provided by: 41
-INFO:root:Row is provided by: 42
-INFO:root:Row is provided by: 43
-INFO:root:Row is provided by: 44
-INFO:root:Row is provided by: 45
-INFO:root:Row is provided by: 46
-INFO:root:Row is provided by: 47
-INFO:root:Row is provided by: 48
-INFO:root:Row is provided by: 49
-INFO:root:Row is provided by: 50
-INFO:root:Row is provided by: 51
-INFO:root:Row is provided by: 52
-INFO:root:Row is provided by: 53
-INFO:root:Row is provided by: 54
-INFO:root:Row is provided by: 55
-INFO:root:Row is provided by: 56
-INFO:root:Row is provided by: 57
-INFO:root:Row is provided by: 58
-INFO:root:Row is provided by: 59
-INFO:root:Row is provided by: 60
-INFO:root:Row is provided by: 61
-INFO:root:Row is provided by: 62
-INFO:root:Row is provided by: 63
-INFO:root:Row is provided by: 64
-INFO:root:Row is provided by: 65
-INFO:root:Row is provided by: 66
-INFO:root:Row is provided by: 67
-INFO:root:Row is provided by: 68
-INFO:root:Row is provided by: 69
-INFO:root:Row is provided by: 70
-INFO:root:Row is provided by: 71
-INFO:root:Row is provided by: 72
-INFO:root:Row is provided by: 73
-INFO:root:Row is provided by: 74
-INFO:root:Row is provided by: 75
-INFO:root:Row is provided by: 76
-INFO:root:Row is provided by: 77
-INFO:root:Row is provided by: 78
-INFO:root:Row is provided by: 79
-INFO:root:Row is provided by: 80
-INFO:root:Row is provided by: 81
-INFO:root:Row is provided by: 82
-INFO:root:Row is provided by: 83
-INFO:root:Row is provided by: 84
-INFO:root:Row is provided by: 85
-INFO:root:Row is provided by: 86
-INFO:root:Row is provided by: 87
-INFO:root:Row is provided by: 88
-INFO:root:Row is provided by: 89
-INFO:root:Row is provided by: 90
-INFO:root:Row is provided by: 91
-INFO:root:Row is provided by: 92
-INFO:root:Row is provided by: 93
-INFO:root:Row is provided by: 94
-INFO:root:Row is provided by: 95
-INFO:root:Row is provided by: 96
-INFO:root:Row is provided by: 97
-INFO:root:Row is provided by: 98
-INFO:root:Row is provided by: 99
 INFO:root:Solving the linear system.
 Grid Cell I: 0 and J: 0
-Calculated Integral: 0.6486230375428755
-Actual Integral: 0.6486230375428761
-Error:  5.551115123125783e-16
+Calculated Integral: 0.3411300933456591
+Actual Integral: 0.34113009334564026
+Error:  1.8818280267396403e-14
 Grid Cell I: 0 and J: 1
-Calculated Integral: 0.648623037542877
-Actual Integral: 0.6486230375428761
-Error:  8.881784197001252e-16
+Calculated Integral: 0.3411300933456493
+Actual Integral: 0.34113009334564026
+Error:  9.048317650695026e-15
 Grid Cell I: 0 and J: 2
-Calculated Integral: 0.6486230375428768
-Actual Integral: 0.6486230375428761
-Error:  6.661338147750939e-16
+Calculated Integral: 0.3411300933456499
+Actual Integral: 0.34113009334564026
+Error:  9.658940314238862e-15
 Grid Cell I: 0 and J: 3
-Calculated Integral: 0.6486230375428774
-Actual Integral: 0.6486230375428761
-Error:  1.3322676295501878e-15
+Calculated Integral: 0.3411300933456493
+Actual Integral: 0.34113009334564026
+Error:  9.048317650695026e-15
 Grid Cell I: 0 and J: 4
-Calculated Integral: 0.6486230375428759
-Actual Integral: 0.6486230375428761
-Error:  2.220446049250313e-16
-Grid Cell I: 0 and J: 5
-Calculated Integral: 0.6486230375428761
-Actual Integral: 0.6486230375428761
-Error:  0.0
-Grid Cell I: 0 and J: 6
-Calculated Integral: 0.6486230375428776
-Actual Integral: 0.6486230375428761
-Error:  1.5543122344752192e-15
-Grid Cell I: 0 and J: 7
-Calculated Integral: 0.6486230375428769
-Actual Integral: 0.6486230375428761
-Error:  7.771561172376096e-16
-Grid Cell I: 0 and J: 8
-Calculated Integral: 0.6486230375428764
-Actual Integral: 0.6486230375428761
-Error:  3.3306690738754696e-16
-Grid Cell I: 0 and J: 9
-Calculated Integral: 0.6486230375428756
-Actual Integral: 0.6486230375428761
-Error:  4.440892098500626e-16
+Calculated Integral: 0.3411300933456591
+Actual Integral: 0.34113009334564026
+Error:  1.8818280267396403e-14
 Grid Cell I: 1 and J: 0
-Calculated Integral: -8.113301697143527e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.007874339542525e-15
+Calculated Integral: -2.7047808437430376e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.731526364627371e-15
 Grid Cell I: 1 and J: 1
-Calculated Integral: -8.335346302068558e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.2299189444675562e-15
+Calculated Integral: -2.689948958023436e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.583207507431354e-15
 Grid Cell I: 1 and J: 2
-Calculated Integral: -1.0240072678691092e-14
-Actual Integral: -7.105427357601002e-15
-Error:  3.1346453210900904e-15
+Calculated Integral: -2.643718577388654e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.1209037010835345e-15
 Grid Cell I: 1 and J: 3
-Calculated Integral: -1.1263559529517408e-14
-Actual Integral: -7.105427357601002e-15
-Error:  4.1581321719164066e-15
+Calculated Integral: -2.683964162031316e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.523359547510154e-15
 Grid Cell I: 1 and J: 4
-Calculated Integral: -9.648531973383001e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.5431046157819992e-15
-Grid Cell I: 1 and J: 5
-Calculated Integral: -8.906070325664928e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.8006429680639258e-15
-Grid Cell I: 1 and J: 6
-Calculated Integral: -1.1195905313954313e-14
-Actual Integral: -7.105427357601002e-15
-Error:  4.090477956353311e-15
-Grid Cell I: 1 and J: 7
-Calculated Integral: -1.0186296250935811e-14
-Actual Integral: -7.105427357601002e-15
-Error:  3.0808688933348094e-15
-Grid Cell I: 1 and J: 8
-Calculated Integral: -8.991071775987791e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.8856444183867893e-15
-Grid Cell I: 1 and J: 9
-Calculated Integral: -8.246875404793741e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.141448047192739e-15
+Calculated Integral: -2.6960204901893547e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.643922829090542e-15
 Grid Cell I: 2 and J: 0
-Calculated Integral: -1.355512924128277e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  6.557254739192331e-16
+Calculated Integral: 9.874913386997974e-16
+Actual Integral: 0.0
+Error:  9.874913386997974e-16
 Grid Cell I: 2 and J: 1
-Calculated Integral: -1.1711551867188419e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.499302848013585e-15
+Calculated Integral: 2.1311077902375075e-15
+Actual Integral: 0.0
+Error:  2.1311077902375075e-15
 Grid Cell I: 2 and J: 2
-Calculated Integral: -1.2382022490653455e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.828832224548549e-15
+Calculated Integral: 1.8067145002298446e-15
+Actual Integral: 0.0
+Error:  1.8067145002298446e-15
 Grid Cell I: 2 and J: 3
-Calculated Integral: -1.2388527703688368e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.822327011513636e-15
+Calculated Integral: 2.153659195425206e-15
+Actual Integral: 0.0
+Error:  2.153659195425206e-15
 Grid Cell I: 2 and J: 4
-Calculated Integral: -9.577408310867952e-15
-Actual Integral: -1.4210854715202004e-14
-Error:  4.633446404334052e-15
-Grid Cell I: 2 and J: 5
-Calculated Integral: -1.0182826803983858e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  4.028027911218146e-15
-Grid Cell I: 2 and J: 6
-Calculated Integral: -1.2253652953431171e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.9572017617708326e-15
-Grid Cell I: 2 and J: 7
-Calculated Integral: -1.321859288694327e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  9.922618282587337e-16
-Grid Cell I: 2 and J: 8
-Calculated Integral: -1.208321637191645e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.127638343285554e-15
-Grid Cell I: 2 and J: 9
-Calculated Integral: -1.3823144018321187e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  3.877106968808164e-16
+Calculated Integral: 1.052977149917922e-15
+Actual Integral: 0.0
+Error:  1.052977149917922e-15
 Grid Cell I: 3 and J: 0
-Calculated Integral: 2.6768951638667104e-16
-Actual Integral: 0.0
-Error:  2.6768951638667104e-16
+Calculated Integral: -2.7156228654678927e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.839946581875921e-15
 Grid Cell I: 3 and J: 1
-Calculated Integral: 6.133331689750499e-16
-Actual Integral: 0.0
-Error:  6.133331689750499e-16
+Calculated Integral: -2.6944592390609756e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.628310317806751e-15
 Grid Cell I: 3 and J: 2
-Calculated Integral: -8.819984673169579e-16
-Actual Integral: 0.0
-Error:  8.819984673169579e-16
+Calculated Integral: -2.640422602784298e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.087943955039975e-15
 Grid Cell I: 3 and J: 3
-Calculated Integral: -1.3504822260479443e-15
-Actual Integral: 0.0
-Error:  1.3504822260479443e-15
+Calculated Integral: -2.6759844340418226e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.443562267615221e-15
 Grid Cell I: 3 and J: 4
-Calculated Integral: -1.2197274440461925e-16
-Actual Integral: 0.0
-Error:  1.2197274440461925e-16
-Grid Cell I: 3 and J: 5
-Calculated Integral: -2.5088438271314573e-16
-Actual Integral: 0.0
-Error:  2.5088438271314573e-16
-Grid Cell I: 3 and J: 6
-Calculated Integral: -1.4649739754624136e-15
-Actual Integral: 0.0
-Error:  1.4649739754624136e-15
-Grid Cell I: 3 and J: 7
-Calculated Integral: -8.875278983966339e-16
-Actual Integral: 0.0
-Error:  8.875278983966339e-16
-Grid Cell I: 3 and J: 8
-Calculated Integral: 4.1730941618967066e-16
-Actual Integral: 0.0
-Error:  4.1730941618967066e-16
-Grid Cell I: 3 and J: 9
-Calculated Integral: -1.3986208025063007e-17
-Actual Integral: 0.0
-Error:  1.3986208025063007e-17
+Calculated Integral: -2.6945459752347745e-14
+Actual Integral: -2.1316282072803006e-14
+Error:  5.629177679544739e-15
 Grid Cell I: 4 and J: 0
-Calculated Integral: -1.4496636855342027e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.857821401400229e-16
+Calculated Integral: 0.34113009334569444
+Actual Integral: 0.3411300933456758
+Error:  1.865174681370263e-14
 Grid Cell I: 4 and J: 1
-Calculated Integral: -1.220304781703041e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.0078068981715935e-15
+Calculated Integral: 0.34113009334568495
+Actual Integral: 0.3411300933456758
+Error:  9.159339953157541e-15
 Grid Cell I: 4 and J: 2
-Calculated Integral: -1.3620018741306028e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  5.908359738959756e-16
+Calculated Integral: 0.3411300933456853
+Actual Integral: 0.3411300933456758
+Error:  9.492406860545088e-15
 Grid Cell I: 4 and J: 3
-Calculated Integral: -1.3922321412049299e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.8853330315270487e-16
+Calculated Integral: 0.34113009334568484
+Actual Integral: 0.3411300933456758
+Error:  9.048317650695026e-15
 Grid Cell I: 4 and J: 4
-Calculated Integral: -1.4370124014340124e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.592692991381206e-16
-Grid Cell I: 4 and J: 5
-Calculated Integral: -1.4574441913745018e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  3.635871985430139e-16
-Grid Cell I: 4 and J: 6
-Calculated Integral: -1.3585405586949428e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  6.254491282525754e-16
-Grid Cell I: 4 and J: 7
-Calculated Integral: -1.3811705685401465e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  3.9914902980053846e-16
-Grid Cell I: 4 and J: 8
-Calculated Integral: -1.2298620238535007e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.9122344766669963e-15
-Grid Cell I: 4 and J: 9
-Calculated Integral: -1.4354497950529177e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.4364323532717327e-16
-Grid Cell I: 5 and J: 0
-Calculated Integral: -1.3796743695421165e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  4.141110197808384e-16
-Grid Cell I: 5 and J: 1
-Calculated Integral: -1.1719276807667378e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.4915779075346256e-15
-Grid Cell I: 5 and J: 2
-Calculated Integral: -1.3401714633876072e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  8.09140081325932e-16
-Grid Cell I: 5 and J: 3
-Calculated Integral: -1.3851495905131683e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  3.5935881007032044e-16
-Grid Cell I: 5 and J: 4
-Calculated Integral: -1.4440217684791312e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.2936296958930846e-16
-Grid Cell I: 5 and J: 5
-Calculated Integral: -1.4547391069541504e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  3.365363543395006e-16
-Grid Cell I: 5 and J: 6
-Calculated Integral: -1.3616684819625635e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  5.941698955763686e-16
-Grid Cell I: 5 and J: 7
-Calculated Integral: -1.3361165472625114e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  8.496892425768898e-16
-Grid Cell I: 5 and J: 8
-Calculated Integral: -1.1726595172331655e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.4842595428703484e-15
-Grid Cell I: 5 and J: 9
-Calculated Integral: -1.3792230703878194e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  4.1862401132380933e-16
-Grid Cell I: 6 and J: 0
-Calculated Integral: -7.347312862282518e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.4188550468151604e-16
-Grid Cell I: 6 and J: 1
-Calculated Integral: -6.833075771872643e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.723515857283587e-16
-Grid Cell I: 6 and J: 2
-Calculated Integral: -8.521178554432574e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.4157511968315717e-15
-Grid Cell I: 6 and J: 3
-Calculated Integral: -8.555981444169358e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.4505540865683564e-15
-Grid Cell I: 6 and J: 4
-Calculated Integral: -7.900581230901871e-15
-Actual Integral: -7.105427357601002e-15
-Error:  7.95153873300869e-16
-Grid Cell I: 6 and J: 5
-Calculated Integral: -7.906435922633293e-15
-Actual Integral: -7.105427357601002e-15
-Error:  8.010085650322907e-16
-Grid Cell I: 6 and J: 6
-Calculated Integral: -8.843511860312514e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.7380845027115122e-15
-Grid Cell I: 6 and J: 7
-Calculated Integral: -8.616263084959552e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.5108357273585504e-15
-Grid Cell I: 6 and J: 8
-Calculated Integral: -7.29852376452067e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.9309640691966834e-16
-Grid Cell I: 6 and J: 9
-Calculated Integral: -7.424508056963486e-15
-Actual Integral: -7.105427357601002e-15
-Error:  3.1908069936248395e-16
-Grid Cell I: 7 and J: 0
-Calculated Integral: -1.344974479011718e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  7.611099250848241e-16
-Grid Cell I: 7 and J: 1
-Calculated Integral: -1.1696806717642616e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.5140479975593877e-15
-Grid Cell I: 7 and J: 2
-Calculated Integral: -1.2119211884042969e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.091642831159035e-15
-Grid Cell I: 7 and J: 3
-Calculated Integral: -1.1601396926463892e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.609457788738112e-15
-Grid Cell I: 7 and J: 4
-Calculated Integral: -9.171916698358373e-15
-Actual Integral: -1.4210854715202004e-14
-Error:  5.0389380168436304e-15
-Grid Cell I: 7 and J: 5
-Calculated Integral: -8.79071121451247e-15
-Actual Integral: -1.4210854715202004e-14
-Error:  5.420143500689534e-15
-Grid Cell I: 7 and J: 6
-Calculated Integral: -1.1776603997537549e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.4342507176644546e-15
-Grid Cell I: 7 and J: 7
-Calculated Integral: -1.2112272990139061e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.0985817250629424e-15
-Grid Cell I: 7 and J: 8
-Calculated Integral: -1.152376805091393e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.687086664288074e-15
-Grid Cell I: 7 and J: 9
-Calculated Integral: -1.3404641979741783e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  8.062127354602211e-16
-Grid Cell I: 8 and J: 0
-Calculated Integral: -1.5917822615563182e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.7069679003611782e-15
-Grid Cell I: 8 and J: 1
-Calculated Integral: -1.6268236757710497e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.0573820425084932e-15
-Grid Cell I: 8 and J: 2
-Calculated Integral: -1.847827446610495e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  4.2674197509029455e-15
-Grid Cell I: 8 and J: 3
-Calculated Integral: -1.8979609550662246e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  4.768754835460243e-15
-Grid Cell I: 8 and J: 4
-Calculated Integral: -1.6172826966531773e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.961972251329769e-15
-Grid Cell I: 8 and J: 5
-Calculated Integral: -1.576169750272527e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.5508427875232655e-15
-Grid Cell I: 8 and J: 6
-Calculated Integral: -1.8795728862208705e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  4.584874147006701e-15
-Grid Cell I: 8 and J: 7
-Calculated Integral: -1.7593565493356778e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  3.382710778154774e-15
-Grid Cell I: 8 and J: 8
-Calculated Integral: -1.623874645861889e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.0278917434168875e-15
-Grid Cell I: 8 and J: 9
-Calculated Integral: -1.6235277011666938e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.024422296464934e-15
-Grid Cell I: 9 and J: 0
-Calculated Integral: 0.6486230375428541
-Actual Integral: 0.6486230375428548
-Error:  6.661338147750939e-16
-Grid Cell I: 9 and J: 1
-Calculated Integral: 0.6486230375428557
-Actual Integral: 0.6486230375428548
-Error:  8.881784197001252e-16
-Grid Cell I: 9 and J: 2
-Calculated Integral: 0.6486230375428552
-Actual Integral: 0.6486230375428548
-Error:  4.440892098500626e-16
-Grid Cell I: 9 and J: 3
-Calculated Integral: 0.6486230375428559
-Actual Integral: 0.6486230375428548
-Error:  1.1102230246251565e-15
-Grid Cell I: 9 and J: 4
-Calculated Integral: 0.6486230375428546
-Actual Integral: 0.6486230375428548
-Error:  2.220446049250313e-16
-Grid Cell I: 9 and J: 5
-Calculated Integral: 0.648623037542854
-Actual Integral: 0.6486230375428548
-Error:  7.771561172376096e-16
-Grid Cell I: 9 and J: 6
-Calculated Integral: 0.6486230375428566
-Actual Integral: 0.6486230375428548
-Error:  1.7763568394002505e-15
-Grid Cell I: 9 and J: 7
-Calculated Integral: 0.6486230375428556
-Actual Integral: 0.6486230375428548
-Error:  7.771561172376096e-16
-Grid Cell I: 9 and J: 8
-Calculated Integral: 0.6486230375428552
-Actual Integral: 0.6486230375428548
-Error:  4.440892098500626e-16
-Grid Cell I: 9 and J: 9
 INFO:root:Calculation of the new grid
-Calculated Integral: 0.6486230375428543
-Actual Integral: 0.6486230375428548
-Error:  4.440892098500626e-16
+Calculated Integral: 0.34113009334569455
+Actual Integral: 0.3411300933456758
+Error:  1.8762769116165146e-14
 INFO:root:Finish calculation of the new grid
 DEBUG:root:Calculating Integral for Index 0 and index 0
 DEBUG:root:Calculating Integral for Index 0 and index 1
 DEBUG:root:Calculating Integral for Index 0 and index 2
 DEBUG:root:Calculating Integral for Index 0 and index 3
 DEBUG:root:Calculating Integral for Index 0 and index 4
-DEBUG:root:Calculating Integral for Index 0 and index 5
-DEBUG:root:Calculating Integral for Index 0 and index 6
-DEBUG:root:Calculating Integral for Index 0 and index 7
-DEBUG:root:Calculating Integral for Index 0 and index 8
-DEBUG:root:Calculating Integral for Index 0 and index 9
 DEBUG:root:Calculating Integral for Index 1 and index 0
 DEBUG:root:Calculating Integral for Index 1 and index 1
 DEBUG:root:Calculating Integral for Index 1 and index 2
 DEBUG:root:Calculating Integral for Index 1 and index 3
 DEBUG:root:Calculating Integral for Index 1 and index 4
-DEBUG:root:Calculating Integral for Index 1 and index 5
-DEBUG:root:Calculating Integral for Index 1 and index 6
-DEBUG:root:Calculating Integral for Index 1 and index 7
-DEBUG:root:Calculating Integral for Index 1 and index 8
-DEBUG:root:Calculating Integral for Index 1 and index 9
 DEBUG:root:Calculating Integral for Index 2 and index 0
 DEBUG:root:Calculating Integral for Index 2 and index 1
 DEBUG:root:Calculating Integral for Index 2 and index 2
 DEBUG:root:Calculating Integral for Index 2 and index 3
 DEBUG:root:Calculating Integral for Index 2 and index 4
-DEBUG:root:Calculating Integral for Index 2 and index 5
-DEBUG:root:Calculating Integral for Index 2 and index 6
-DEBUG:root:Calculating Integral for Index 2 and index 7
-DEBUG:root:Calculating Integral for Index 2 and index 8
-DEBUG:root:Calculating Integral for Index 2 and index 9
 DEBUG:root:Calculating Integral for Index 3 and index 0
 DEBUG:root:Calculating Integral for Index 3 and index 1
 DEBUG:root:Calculating Integral for Index 3 and index 2
 DEBUG:root:Calculating Integral for Index 3 and index 3
 DEBUG:root:Calculating Integral for Index 3 and index 4
-DEBUG:root:Calculating Integral for Index 3 and index 5
-DEBUG:root:Calculating Integral for Index 3 and index 6
-DEBUG:root:Calculating Integral for Index 3 and index 7
-DEBUG:root:Calculating Integral for Index 3 and index 8
-DEBUG:root:Calculating Integral for Index 3 and index 9
 DEBUG:root:Calculating Integral for Index 4 and index 0
 DEBUG:root:Calculating Integral for Index 4 and index 1
 DEBUG:root:Calculating Integral for Index 4 and index 2
 DEBUG:root:Calculating Integral for Index 4 and index 3
 DEBUG:root:Calculating Integral for Index 4 and index 4
-DEBUG:root:Calculating Integral for Index 4 and index 5
-DEBUG:root:Calculating Integral for Index 4 and index 6
-DEBUG:root:Calculating Integral for Index 4 and index 7
-DEBUG:root:Calculating Integral for Index 4 and index 8
-DEBUG:root:Calculating Integral for Index 4 and index 9
-DEBUG:root:Calculating Integral for Index 5 and index 0
-DEBUG:root:Calculating Integral for Index 5 and index 1
-DEBUG:root:Calculating Integral for Index 5 and index 2
-DEBUG:root:Calculating Integral for Index 5 and index 3
-DEBUG:root:Calculating Integral for Index 5 and index 4
-DEBUG:root:Calculating Integral for Index 5 and index 5
-DEBUG:root:Calculating Integral for Index 5 and index 6
-DEBUG:root:Calculating Integral for Index 5 and index 7
-DEBUG:root:Calculating Integral for Index 5 and index 8
-DEBUG:root:Calculating Integral for Index 5 and index 9
-DEBUG:root:Calculating Integral for Index 6 and index 0
-DEBUG:root:Calculating Integral for Index 6 and index 1
-DEBUG:root:Calculating Integral for Index 6 and index 2
-DEBUG:root:Calculating Integral for Index 6 and index 3
-DEBUG:root:Calculating Integral for Index 6 and index 4
-DEBUG:root:Calculating Integral for Index 6 and index 5
-DEBUG:root:Calculating Integral for Index 6 and index 6
-DEBUG:root:Calculating Integral for Index 6 and index 7
-DEBUG:root:Calculating Integral for Index 6 and index 8
-DEBUG:root:Calculating Integral for Index 6 and index 9
-DEBUG:root:Calculating Integral for Index 7 and index 0
-DEBUG:root:Calculating Integral for Index 7 and index 1
-DEBUG:root:Calculating Integral for Index 7 and index 2
-DEBUG:root:Calculating Integral for Index 7 and index 3
-DEBUG:root:Calculating Integral for Index 7 and index 4
-DEBUG:root:Calculating Integral for Index 7 and index 5
-DEBUG:root:Calculating Integral for Index 7 and index 6
-DEBUG:root:Calculating Integral for Index 7 and index 7
-DEBUG:root:Calculating Integral for Index 7 and index 8
-DEBUG:root:Calculating Integral for Index 7 and index 9
-DEBUG:root:Calculating Integral for Index 8 and index 0
-DEBUG:root:Calculating Integral for Index 8 and index 1
-DEBUG:root:Calculating Integral for Index 8 and index 2
-DEBUG:root:Calculating Integral for Index 8 and index 3
-DEBUG:root:Calculating Integral for Index 8 and index 4
-DEBUG:root:Calculating Integral for Index 8 and index 5
-DEBUG:root:Calculating Integral for Index 8 and index 6
-DEBUG:root:Calculating Integral for Index 8 and index 7
-DEBUG:root:Calculating Integral for Index 8 and index 8
-DEBUG:root:Calculating Integral for Index 8 and index 9
-DEBUG:root:Calculating Integral for Index 9 and index 0
-DEBUG:root:Calculating Integral for Index 9 and index 1
-DEBUG:root:Calculating Integral for Index 9 and index 2
-DEBUG:root:Calculating Integral for Index 9 and index 3
-DEBUG:root:Calculating Integral for Index 9 and index 4
-DEBUG:root:Calculating Integral for Index 9 and index 5
-DEBUG:root:Calculating Integral for Index 9 and index 6
-DEBUG:root:Calculating Integral for Index 9 and index 7
-DEBUG:root:Calculating Integral for Index 9 and index 8
-DEBUG:root:Calculating Integral for Index 9 and index 9
 INFO:root:Calculating the two dimensional integral constrained function.
 INFO:root:Row is provided by: 0
 INFO:root:Row is provided by: 1
@@ -1336,487 +361,574 @@ INFO:root:Row is provided by: 21
 INFO:root:Row is provided by: 22
 INFO:root:Row is provided by: 23
 INFO:root:Row is provided by: 24
-INFO:root:Row is provided by: 25
-INFO:root:Row is provided by: 26
-INFO:root:Row is provided by: 27
-INFO:root:Row is provided by: 28
-INFO:root:Row is provided by: 29
-INFO:root:Row is provided by: 30
-INFO:root:Row is provided by: 31
-INFO:root:Row is provided by: 32
-INFO:root:Row is provided by: 33
-INFO:root:Row is provided by: 34
-INFO:root:Row is provided by: 35
-INFO:root:Row is provided by: 36
-INFO:root:Row is provided by: 37
-INFO:root:Row is provided by: 38
-INFO:root:Row is provided by: 39
-INFO:root:Row is provided by: 40
-INFO:root:Row is provided by: 41
-INFO:root:Row is provided by: 42
-INFO:root:Row is provided by: 43
-INFO:root:Row is provided by: 44
-INFO:root:Row is provided by: 45
-INFO:root:Row is provided by: 46
-INFO:root:Row is provided by: 47
-INFO:root:Row is provided by: 48
-INFO:root:Row is provided by: 49
-INFO:root:Row is provided by: 50
-INFO:root:Row is provided by: 51
-INFO:root:Row is provided by: 52
-INFO:root:Row is provided by: 53
-INFO:root:Row is provided by: 54
-INFO:root:Row is provided by: 55
-INFO:root:Row is provided by: 56
-INFO:root:Row is provided by: 57
-INFO:root:Row is provided by: 58
-INFO:root:Row is provided by: 59
-INFO:root:Row is provided by: 60
-INFO:root:Row is provided by: 61
-INFO:root:Row is provided by: 62
-INFO:root:Row is provided by: 63
-INFO:root:Row is provided by: 64
-INFO:root:Row is provided by: 65
-INFO:root:Row is provided by: 66
-INFO:root:Row is provided by: 67
-INFO:root:Row is provided by: 68
-INFO:root:Row is provided by: 69
-INFO:root:Row is provided by: 70
-INFO:root:Row is provided by: 71
-INFO:root:Row is provided by: 72
-INFO:root:Row is provided by: 73
-INFO:root:Row is provided by: 74
-INFO:root:Row is provided by: 75
-INFO:root:Row is provided by: 76
-INFO:root:Row is provided by: 77
-INFO:root:Row is provided by: 78
-INFO:root:Row is provided by: 79
-INFO:root:Row is provided by: 80
-INFO:root:Row is provided by: 81
-INFO:root:Row is provided by: 82
-INFO:root:Row is provided by: 83
-INFO:root:Row is provided by: 84
-INFO:root:Row is provided by: 85
-INFO:root:Row is provided by: 86
-INFO:root:Row is provided by: 87
-INFO:root:Row is provided by: 88
-INFO:root:Row is provided by: 89
-INFO:root:Row is provided by: 90
-INFO:root:Row is provided by: 91
-INFO:root:Row is provided by: 92
-INFO:root:Row is provided by: 93
-INFO:root:Row is provided by: 94
-INFO:root:Row is provided by: 95
-INFO:root:Row is provided by: 96
-INFO:root:Row is provided by: 97
-INFO:root:Row is provided by: 98
-INFO:root:Row is provided by: 99
 INFO:root:Solving the linear system.
 Grid Cell I: 0 and J: 0
-Calculated Integral: 0.40152854705030405
-Actual Integral: 0.4015285470503045
-Error:  4.440892098500626e-16
+Calculated Integral: 0.2111757720711056
+Actual Integral: 0.21117577207109406
+Error:  1.1546319456101628e-14
 Grid Cell I: 0 and J: 1
-Calculated Integral: 0.40152854705030505
-Actual Integral: 0.4015285470503045
-Error:  5.551115123125783e-16
+Calculated Integral: 0.2111757720710996
+Actual Integral: 0.21117577207109406
+Error:  5.551115123125783e-15
 Grid Cell I: 0 and J: 2
-Calculated Integral: 0.40152854705030483
-Actual Integral: 0.4015285470503045
-Error:  3.3306690738754696e-16
+Calculated Integral: 0.2111757720711
+Actual Integral: 0.21117577207109406
+Error:  5.9396931817445875e-15
 Grid Cell I: 0 and J: 3
-Calculated Integral: 0.4015285470503055
-Actual Integral: 0.4015285470503045
-Error:  9.992007221626409e-16
+Calculated Integral: 0.21117577207109967
+Actual Integral: 0.21117577207109406
+Error:  5.6066262743570405e-15
 Grid Cell I: 0 and J: 4
-Calculated Integral: 0.4015285470503043
-Actual Integral: 0.4015285470503045
-Error:  2.220446049250313e-16
-Grid Cell I: 0 and J: 5
-Calculated Integral: 0.40152854705030444
-Actual Integral: 0.4015285470503045
-Error:  5.551115123125783e-17
-Grid Cell I: 0 and J: 6
-Calculated Integral: 0.4015285470503054
-Actual Integral: 0.4015285470503045
-Error:  8.881784197001252e-16
-Grid Cell I: 0 and J: 7
-Calculated Integral: 0.4015285470503048
-Actual Integral: 0.4015285470503045
-Error:  2.7755575615628914e-16
-Grid Cell I: 0 and J: 8
-Calculated Integral: 0.40152854705030494
-Actual Integral: 0.4015285470503045
-Error:  4.440892098500626e-16
-Grid Cell I: 0 and J: 9
-Calculated Integral: 0.4015285470503043
-Actual Integral: 0.4015285470503045
-Error:  2.220446049250313e-16
+Calculated Integral: 0.2111757720711056
+Actual Integral: 0.21117577207109406
+Error:  1.1546319456101628e-14
 Grid Cell I: 1 and J: 0
-Calculated Integral: -7.732529894166618e-15
+Calculated Integral: -1.0729264698916552e-14
 Actual Integral: -7.105427357601002e-15
-Error:  6.271025365656158e-16
+Error:  3.62383734131555e-15
 Grid Cell I: 1 and J: 1
-Calculated Integral: -7.93202309390395e-15
+Calculated Integral: -1.0720591081536668e-14
 Actual Integral: -7.105427357601002e-15
-Error:  8.265957363029486e-16
+Error:  3.615163723935666e-15
 Grid Cell I: 1 and J: 2
-Calculated Integral: -9.182758720083228e-15
+Calculated Integral: -1.0492041263576724e-14
 Actual Integral: -7.105427357601002e-15
-Error:  2.0773313624822265e-15
+Error:  3.3866139059757217e-15
 Grid Cell I: 1 and J: 3
-Calculated Integral: -9.653736143810931e-15
+Calculated Integral: -1.0739673039772413e-14
 Actual Integral: -7.105427357601002e-15
-Error:  2.5483087862099296e-15
+Error:  3.634245682171411e-15
 Grid Cell I: 1 and J: 4
-Calculated Integral: -8.650198612958349e-15
+Calculated Integral: -1.0719290038929685e-14
 Actual Integral: -7.105427357601002e-15
-Error:  1.5447712553573467e-15
-Grid Cell I: 1 and J: 5
-Calculated Integral: -8.407337326321596e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.3019099687205937e-15
-Grid Cell I: 1 and J: 6
-Calculated Integral: -9.888791174805789e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.783363817204787e-15
-Grid Cell I: 1 and J: 7
-Calculated Integral: -9.117706589734098e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.0122792321330962e-15
-Grid Cell I: 1 and J: 8
-Calculated Integral: -8.125444761475364e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.0200174038743626e-15
-Grid Cell I: 1 and J: 9
-Calculated Integral: -7.85049109053304e-15
-Actual Integral: -7.105427357601002e-15
-Error:  7.450637329320386e-16
+Error:  3.613862681328683e-15
 Grid Cell I: 2 and J: 0
-Calculated Integral: -6.6942978937944986e-15
+Calculated Integral: -6.489600523629235e-15
 Actual Integral: -7.105427357601002e-15
-Error:  4.111294638065033e-16
+Error:  6.158268339717665e-16
 Grid Cell I: 2 and J: 1
-Calculated Integral: -5.746922035476665e-15
+Calculated Integral: -5.875725253567943e-15
 Actual Integral: -7.105427357601002e-15
-Error:  1.358505322124337e-15
+Error:  1.2297021040330591e-15
 Grid Cell I: 2 and J: 2
-Calculated Integral: -6.175398734042936e-15
+Calculated Integral: -6.118369699770199e-15
 Actual Integral: -7.105427357601002e-15
-Error:  9.300286235580657e-16
+Error:  9.870576578308032e-16
 Grid Cell I: 2 and J: 3
-Calculated Integral: -6.031199845102364e-15
+Calculated Integral: -5.9095523613494905e-15
 Actual Integral: -7.105427357601002e-15
-Error:  1.0742275124986378e-15
+Error:  1.1958749962515114e-15
 Grid Cell I: 2 and J: 4
-Calculated Integral: -4.142519660632615e-15
+Calculated Integral: -6.470084884524496e-15
 Actual Integral: -7.105427357601002e-15
-Error:  2.9629076969683865e-15
-Grid Cell I: 2 and J: 5
-Calculated Integral: -4.638000053458491e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.467427304142511e-15
-Grid Cell I: 2 and J: 6
-Calculated Integral: -5.8750747322644514e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.2303526253365504e-15
-Grid Cell I: 2 and J: 7
-Calculated Integral: -6.537955940522089e-15
-Actual Integral: -7.105427357601002e-15
-Error:  5.67471417078913e-16
-Grid Cell I: 2 and J: 8
-Calculated Integral: -5.839512901006927e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.265914456594075e-15
-Grid Cell I: 2 and J: 9
-Calculated Integral: -6.798814983222101e-15
-Actual Integral: -7.105427357601002e-15
-Error:  3.0661237437890065e-16
+Error:  6.353424730765056e-16
 Grid Cell I: 3 and J: 0
-Calculated Integral: -7.023786934012843e-15
+Calculated Integral: -1.0664212568567422e-14
 Actual Integral: -7.105427357601002e-15
-Error:  8.164042358815848e-17
+Error:  3.55878521096642e-15
 Grid Cell I: 3 and J: 1
-Calculated Integral: -6.8568740095587e-15
+Calculated Integral: -1.0568369096519703e-14
 Actual Integral: -7.105427357601002e-15
-Error:  2.485533480423019e-16
+Error:  3.462941738918701e-15
 Grid Cell I: 3 and J: 2
-Calculated Integral: -7.668941436750343e-15
+Calculated Integral: -1.030382376643324e-14
 Actual Integral: -7.105427357601002e-15
-Error:  5.635140791493409e-16
+Error:  3.198396408832238e-15
 Grid Cell I: 3 and J: 3
-Calculated Integral: -7.951213472356944e-15
+Calculated Integral: -1.0565767011305738e-14
 Actual Integral: -7.105427357601002e-15
-Error:  8.45786114755942e-16
+Error:  3.460339653704736e-15
 Grid Cell I: 3 and J: 4
-Calculated Integral: -7.260630898592302e-15
+Calculated Integral: -1.0623880247750961e-14
 Actual Integral: -7.105427357601002e-15
-Error:  1.5520354099129996e-16
-Grid Cell I: 3 and J: 5
-Calculated Integral: -7.401577181015417e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.9614982341441554e-16
-Grid Cell I: 3 and J: 6
-Calculated Integral: -8.057248444826026e-15
-Actual Integral: -7.105427357601002e-15
-Error:  9.518210872250243e-16
-Grid Cell I: 3 and J: 7
-Calculated Integral: -7.640969020700217e-15
-Actual Integral: -7.105427357601002e-15
-Error:  5.355416630992149e-16
-Grid Cell I: 3 and J: 8
-Calculated Integral: -6.8268416093808515e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.7858574822015036e-16
-Grid Cell I: 3 and J: 9
-Calculated Integral: -7.07902703470098e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.6400322900022033e-17
+Error:  3.518452890149959e-15
 Grid Cell I: 4 and J: 0
-Calculated Integral: -2.0246797944808992e-16
-Actual Integral: 0.0
-Error:  2.0246797944808992e-16
+Calculated Integral: 0.21117577207114827
+Actual Integral: 0.2111757720711367
+Error:  1.1574075031717257e-14
 Grid Cell I: 4 and J: 1
-Calculated Integral: 1.1614786823294088e-15
-Actual Integral: 0.0
-Error:  1.1614786823294088e-15
+Calculated Integral: 0.21117577207114213
+Actual Integral: 0.2111757720711367
+Error:  5.440092820663267e-15
 Grid Cell I: 4 and J: 2
-Calculated Integral: 2.219632897620949e-16
-Actual Integral: 0.0
-Error:  2.219632897620949e-16
+Calculated Integral: 0.21117577207114258
+Actual Integral: 0.2111757720711367
+Error:  5.88418203051333e-15
 Grid Cell I: 4 and J: 3
-Calculated Integral: 5.965822454101488e-17
-Actual Integral: 0.0
-Error:  5.965822454101488e-17
+Calculated Integral: 0.21117577207114213
+Actual Integral: 0.2111757720711367
+Error:  5.440092820663267e-15
 Grid Cell I: 4 and J: 4
-Calculated Integral: -2.511960908377353e-16
-Actual Integral: 0.0
-Error:  2.511960908377353e-16
-Grid Cell I: 4 and J: 5
-Calculated Integral: -4.0858158870116235e-16
-Actual Integral: 0.0
-Error:  4.0858158870116235e-16
-Grid Cell I: 4 and J: 6
-Calculated Integral: 1.8210530739609654e-16
-Actual Integral: 0.0
-Error:  1.8210530739609654e-16
-Grid Cell I: 4 and J: 7
-Calculated Integral: 1.1332623207904735e-16
-Actual Integral: 0.0
-Error:  1.1332623207904735e-16
-Grid Cell I: 4 and J: 8
-Calculated Integral: 1.1964306498649102e-15
-Actual Integral: 0.0
-Error:  1.1964306498649102e-15
-Grid Cell I: 4 and J: 9
-Calculated Integral: -6.612955625803774e-17
-Actual Integral: 0.0
-Error:  6.612955625803774e-17
-Grid Cell I: 5 and J: 0
-Calculated Integral: 2.765867504646302e-16
-Actual Integral: 0.0
-Error:  2.765867504646302e-16
-Grid Cell I: 5 and J: 1
-Calculated Integral: 1.562362435605924e-15
-Actual Integral: 0.0
-Error:  1.562362435605924e-15
-Grid Cell I: 5 and J: 2
-Calculated Integral: 5.646118338489825e-16
-Actual Integral: 0.0
-Error:  5.646118338489825e-16
-Grid Cell I: 5 and J: 3
-Calculated Integral: 2.744386749103933e-16
-Actual Integral: 0.0
-Error:  2.744386749103933e-16
-Grid Cell I: 5 and J: 4
-Calculated Integral: -9.702254191029658e-17
-Actual Integral: 0.0
-Error:  9.702254191029658e-17
-Grid Cell I: 5 and J: 5
-Calculated Integral: -1.8800065670898647e-16
-Actual Integral: 0.0
-Error:  1.8800065670898647e-16
-Grid Cell I: 5 and J: 6
-Calculated Integral: 4.808572160244773e-16
-Actual Integral: 0.0
-Error:  4.808572160244773e-16
-Grid Cell I: 5 and J: 7
-Calculated Integral: 6.139159276427608e-16
-Actual Integral: 0.0
-Error:  6.139159276427608e-16
-Grid Cell I: 5 and J: 8
-Calculated Integral: 1.539499322293636e-15
-Actual Integral: 0.0
-Error:  1.539499322293636e-15
-Grid Cell I: 5 and J: 9
-Calculated Integral: 2.6487059073820873e-16
-Actual Integral: 0.0
-Error:  2.6487059073820873e-16
-Grid Cell I: 6 and J: 0
-Calculated Integral: -7.293211173875491e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.8778381627448937e-16
-Grid Cell I: 6 and J: 1
-Calculated Integral: -7.051921980388842e-15
-Actual Integral: -7.105427357601002e-15
-Error:  5.3505377212159644e-17
-Grid Cell I: 6 and J: 2
-Calculated Integral: -8.197489995837026e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.0920626382360243e-15
-Grid Cell I: 6 and J: 3
-Calculated Integral: -8.247417505879984e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.1419901482789818e-15
-Grid Cell I: 6 and J: 4
-Calculated Integral: -7.930288370427974e-15
-Actual Integral: -7.105427357601002e-15
-Error:  8.248610128269718e-16
-Grid Cell I: 6 and J: 5
-Calculated Integral: -7.96460336918714e-15
-Actual Integral: -7.105427357601002e-15
-Error:  8.59176011586138e-16
-Grid Cell I: 6 and J: 6
-Calculated Integral: -8.422895627496763e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.3174682698957607e-15
-Grid Cell I: 6 and J: 7
-Calculated Integral: -8.202639956156332e-15
-Actual Integral: -7.105427357601002e-15
-Error:  1.0972125985553305e-15
-Grid Cell I: 6 and J: 8
-Calculated Integral: -7.397565632977221e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.9213827537621917e-16
-Grid Cell I: 6 and J: 9
-Calculated Integral: -7.38347100473491e-15
-Actual Integral: -7.105427357601002e-15
-Error:  2.780436471339076e-16
-Grid Cell I: 7 and J: 0
-Calculated Integral: 4.469081354985249e-16
-Actual Integral: 0.0
-Error:  4.469081354985249e-16
-Grid Cell I: 7 and J: 1
-Calculated Integral: 1.3598063647313197e-15
-Actual Integral: 0.0
-Error:  1.3598063647313197e-15
-Grid Cell I: 7 and J: 2
-Calculated Integral: 9.428222091933947e-16
-Actual Integral: 0.0
-Error:  9.428222091933947e-16
-Grid Cell I: 7 and J: 3
-Calculated Integral: 1.308848862624501e-15
-Actual Integral: 0.0
-Error:  1.308848862624501e-15
-Grid Cell I: 7 and J: 4
-Calculated Integral: 2.8017952541370406e-15
-Actual Integral: 0.0
-Error:  2.8017952541370406e-15
-Grid Cell I: 7 and J: 5
-Calculated Integral: 2.927345865710862e-15
-Actual Integral: 0.0
-Error:  2.927345865710862e-15
-Grid Cell I: 7 and J: 6
-Calculated Integral: 1.0256552551712872e-15
-Actual Integral: 0.0
-Error:  1.0256552551712872e-15
-Grid Cell I: 7 and J: 7
-Calculated Integral: 8.628080888639644e-16
-Actual Integral: 0.0
-Error:  8.628080888639644e-16
-Grid Cell I: 7 and J: 8
-Calculated Integral: 1.4383026020192702e-15
-Actual Integral: 0.0
-Error:  1.4383026020192702e-15
-Grid Cell I: 7 and J: 9
-Calculated Integral: 4.351987520356815e-16
-Actual Integral: 0.0
-Error:  4.351987520356815e-16
-Grid Cell I: 8 and J: 0
-Calculated Integral: -1.5274240205975786e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.0633854907737827e-15
-Grid Cell I: 8 and J: 1
-Calculated Integral: -1.5433834765765653e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.222980050563649e-15
-Grid Cell I: 8 and J: 2
-Calculated Integral: -1.686931844213646e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.658463726934457e-15
-Grid Cell I: 8 and J: 3
-Calculated Integral: -1.7214528413855845e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  3.0036736986538415e-15
-Grid Cell I: 8 and J: 4
-Calculated Integral: -1.56472057533108e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.4363510381087963e-15
-Grid Cell I: 8 and J: 5
-Calculated Integral: -1.5474600767451108e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.263746052249104e-15
-Grid Cell I: 8 and J: 6
-Calculated Integral: -1.7231008286877625e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  3.020153571675621e-15
-Grid Cell I: 8 and J: 7
-Calculated Integral: -1.647380148961375e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  2.262946774411745e-15
-Grid Cell I: 8 and J: 8
-Calculated Integral: -1.5583020984699658e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.3721662694976544e-15
-Grid Cell I: 8 and J: 9
-Calculated Integral: -1.5464192426595247e-14
-Actual Integral: -1.4210854715202004e-14
-Error:  1.2533377113932431e-15
-Grid Cell I: 9 and J: 0
-Calculated Integral: 0.4015285470503394
-Actual Integral: 0.40152854705034
-Error:  6.106226635438361e-16
-Grid Cell I: 9 and J: 1
-Calculated Integral: 0.4015285470503406
-Actual Integral: 0.40152854705034
-Error:  5.551115123125783e-16
-Grid Cell I: 9 and J: 2
-Calculated Integral: 0.4015285470503405
-Actual Integral: 0.40152854705034
-Error:  4.996003610813204e-16
-Grid Cell I: 9 and J: 3
-Calculated Integral: 0.401528547050341
-Actual Integral: 0.40152854705034
-Error:  9.992007221626409e-16
-Grid Cell I: 9 and J: 4
-Calculated Integral: 0.4015285470503395
-Actual Integral: 0.40152854705034
-Error:  4.996003610813204e-16
-Grid Cell I: 9 and J: 5
-Calculated Integral: 0.4015285470503395
-Actual Integral: 0.40152854705034
-Error:  4.996003610813204e-16
-Grid Cell I: 9 and J: 6
-Calculated Integral: 0.40152854705034136
-Actual Integral: 0.40152854705034
-Error:  1.3322676295501878e-15
-Grid Cell I: 9 and J: 7
-Calculated Integral: 0.40152854705034063
-Actual Integral: 0.40152854705034
-Error:  6.106226635438361e-16
-Grid Cell I: 9 and J: 8
-Calculated Integral: 0.4015285470503402
-Actual Integral: 0.40152854705034
-Error:  1.6653345369377348e-16
-Grid Cell I: 9 and J: 9
 INFO:root:Calculation of the new grid
-Calculated Integral: 0.4015285470503396
-Actual Integral: 0.40152854705034
-Error:  4.440892098500626e-16
+Calculated Integral: 0.2111757720711483
+Actual Integral: 0.2111757720711367
+Error:  1.1601830607332886e-14
+INFO:root:Finish calculation of the new grid
+DEBUG:root:Calculating Integral for Index 0 and index 0
+DEBUG:root:Calculating Integral for Index 0 and index 1
+DEBUG:root:Calculating Integral for Index 0 and index 2
+DEBUG:root:Calculating Integral for Index 0 and index 3
+DEBUG:root:Calculating Integral for Index 0 and index 4
+DEBUG:root:Calculating Integral for Index 1 and index 0
+DEBUG:root:Calculating Integral for Index 1 and index 1
+DEBUG:root:Calculating Integral for Index 1 and index 2
+DEBUG:root:Calculating Integral for Index 1 and index 3
+DEBUG:root:Calculating Integral for Index 1 and index 4
+DEBUG:root:Calculating Integral for Index 2 and index 0
+DEBUG:root:Calculating Integral for Index 2 and index 1
+DEBUG:root:Calculating Integral for Index 2 and index 2
+DEBUG:root:Calculating Integral for Index 2 and index 3
+DEBUG:root:Calculating Integral for Index 2 and index 4
+DEBUG:root:Calculating Integral for Index 3 and index 0
+DEBUG:root:Calculating Integral for Index 3 and index 1
+DEBUG:root:Calculating Integral for Index 3 and index 2
+DEBUG:root:Calculating Integral for Index 3 and index 3
+DEBUG:root:Calculating Integral for Index 3 and index 4
+DEBUG:root:Calculating Integral for Index 4 and index 0
+DEBUG:root:Calculating Integral for Index 4 and index 1
+DEBUG:root:Calculating Integral for Index 4 and index 2
+DEBUG:root:Calculating Integral for Index 4 and index 3
+DEBUG:root:Calculating Integral for Index 4 and index 4
+INFO:root:Calculating the two dimensional integral constrained function.
+INFO:root:Row is provided by: 0
+INFO:root:Row is provided by: 1
+INFO:root:Row is provided by: 2
+INFO:root:Row is provided by: 3
+INFO:root:Row is provided by: 4
+INFO:root:Row is provided by: 5
+INFO:root:Row is provided by: 6
+INFO:root:Row is provided by: 7
+INFO:root:Row is provided by: 8
+INFO:root:Row is provided by: 9
+INFO:root:Row is provided by: 10
+INFO:root:Row is provided by: 11
+INFO:root:Row is provided by: 12
+INFO:root:Row is provided by: 13
+INFO:root:Row is provided by: 14
+INFO:root:Row is provided by: 15
+INFO:root:Row is provided by: 16
+INFO:root:Row is provided by: 17
+INFO:root:Row is provided by: 18
+INFO:root:Row is provided by: 19
+INFO:root:Row is provided by: 20
+INFO:root:Row is provided by: 21
+INFO:root:Row is provided by: 22
+INFO:root:Row is provided by: 23
+INFO:root:Row is provided by: 24
+INFO:root:Solving the linear system.
+Grid Cell I: 0 and J: 0
+Calculated Integral: -4.435022606105646
+Actual Integral: -4.435022606105633
+Error:  1.2434497875801753e-14
+Grid Cell I: 0 and J: 1
+Calculated Integral: -82.43502260610917
+Actual Integral: -82.43502260610563
+Error:  3.538502824085299e-12
+Grid Cell I: 0 and J: 2
+Calculated Integral: -93.43502260610833
+Actual Integral: -93.43502260610563
+Error:  2.7000623958883807e-12
+Grid Cell I: 0 and J: 3
+Calculated Integral: -46.43502260610666
+Actual Integral: -46.43502260610563
+Error:  1.0302869668521453e-12
+Grid Cell I: 0 and J: 4
+Calculated Integral: -107.43502260611385
+Actual Integral: -107.43502260610563
+Error:  8.213874025386758e-12
+Grid Cell I: 1 and J: 0
+Calculated Integral: -8.163972820596836
+Actual Integral: -8.163972820596314
+Error:  5.222489107836736e-13
+Grid Cell I: 1 and J: 1
+Calculated Integral: 68.83602717940676
+Actual Integral: 68.83602717940369
+Error:  3.069544618483633e-12
+Grid Cell I: 1 and J: 2
+Calculated Integral: -54.16397282059732
+Actual Integral: -54.163972820596314
+Error:  1.0089706847793423e-12
+Grid Cell I: 1 and J: 3
+Calculated Integral: 50.83602717940679
+Actual Integral: 50.836027179403686
+Error:  3.105071755271638e-12
+Grid Cell I: 1 and J: 4
+Calculated Integral: 109.83602717941133
+Actual Integral: 109.83602717940369
+Error:  7.645439836778678e-12
+Grid Cell I: 2 and J: 0
+Calculated Integral: 103.80155987481496
+Actual Integral: 103.80155987481166
+Error:  3.296918293926865e-12
+Grid Cell I: 2 and J: 1
+Calculated Integral: 48.80155987481027
+Actual Integral: 48.80155987481166
+Error:  1.3855583347321954e-12
+Grid Cell I: 2 and J: 2
+Calculated Integral: -52.19844012519154
+Actual Integral: -52.19844012518834
+Error:  3.197442310920451e-12
+Grid Cell I: 2 and J: 3
+Calculated Integral: -47.1984401251881
+Actual Integral: -47.19844012518834
+Error:  2.4158453015843406e-13
+Grid Cell I: 2 and J: 4
+Calculated Integral: -102.19844012519353
+Actual Integral: -102.19844012518834
+Error:  5.186961971048731e-12
+Grid Cell I: 3 and J: 0
+Calculated Integral: 95.17057175459465
+Actual Integral: 95.17057175459024
+Error:  4.405364961712621e-12
+Grid Cell I: 3 and J: 1
+Calculated Integral: 96.17057175459333
+Actual Integral: 96.17057175459024
+Error:  3.083755473198835e-12
+Grid Cell I: 3 and J: 2
+Calculated Integral: 109.17057175459661
+Actual Integral: 109.17057175459024
+Error:  6.366462912410498e-12
+Grid Cell I: 3 and J: 3
+Calculated Integral: -76.82942824541192
+Actual Integral: -76.82942824540976
+Error:  2.1600499167107046e-12
+Grid Cell I: 3 and J: 4
+Calculated Integral: -64.8294282454108
+Actual Integral: -64.82942824540976
+Error:  1.0373923942097463e-12
+Grid Cell I: 4 and J: 0
+Calculated Integral: -58.26553484636719
+Actual Integral: -58.26553484636423
+Error:  2.9558577807620168e-12
+Grid Cell I: 4 and J: 1
+Calculated Integral: -170.2655348463726
+Actual Integral: -170.26553484636423
+Error:  8.355982572538778e-12
+Grid Cell I: 4 and J: 2
+Calculated Integral: -98.26553484636857
+Actual Integral: -98.26553484636423
+Error:  4.334310688136611e-12
+Grid Cell I: 4 and J: 3
+Calculated Integral: -9.265534846363211
+Actual Integral: -9.265534846364233
+Error:  1.021405182655144e-12
+Grid Cell I: 4 and J: 4
+INFO:root:Calculation of the new grid
+Calculated Integral: 11.734465153637643
+Actual Integral: 11.734465153635767
+Error:  1.8758328224066645e-12
+INFO:root:Finish calculation of the new grid
+DEBUG:root:Calculating Integral for Index 0 and index 0
+DEBUG:root:Calculating Integral for Index 0 and index 1
+DEBUG:root:Calculating Integral for Index 0 and index 2
+DEBUG:root:Calculating Integral for Index 0 and index 3
+DEBUG:root:Calculating Integral for Index 0 and index 4
+DEBUG:root:Calculating Integral for Index 1 and index 0
+DEBUG:root:Calculating Integral for Index 1 and index 1
+DEBUG:root:Calculating Integral for Index 1 and index 2
+DEBUG:root:Calculating Integral for Index 1 and index 3
+DEBUG:root:Calculating Integral for Index 1 and index 4
+DEBUG:root:Calculating Integral for Index 2 and index 0
+DEBUG:root:Calculating Integral for Index 2 and index 1
+DEBUG:root:Calculating Integral for Index 2 and index 2
+DEBUG:root:Calculating Integral for Index 2 and index 3
+DEBUG:root:Calculating Integral for Index 2 and index 4
+DEBUG:root:Calculating Integral for Index 3 and index 0
+DEBUG:root:Calculating Integral for Index 3 and index 1
+DEBUG:root:Calculating Integral for Index 3 and index 2
+DEBUG:root:Calculating Integral for Index 3 and index 3
+DEBUG:root:Calculating Integral for Index 3 and index 4
+DEBUG:root:Calculating Integral for Index 4 and index 0
+DEBUG:root:Calculating Integral for Index 4 and index 1
+DEBUG:root:Calculating Integral for Index 4 and index 2
+DEBUG:root:Calculating Integral for Index 4 and index 3
+DEBUG:root:Calculating Integral for Index 4 and index 4
+INFO:root:Calculating the two dimensional integral constrained function.
+INFO:root:Row is provided by: 0
+INFO:root:Row is provided by: 1
+INFO:root:Row is provided by: 2
+INFO:root:Row is provided by: 3
+INFO:root:Row is provided by: 4
+INFO:root:Row is provided by: 5
+INFO:root:Row is provided by: 6
+INFO:root:Row is provided by: 7
+INFO:root:Row is provided by: 8
+INFO:root:Row is provided by: 9
+INFO:root:Row is provided by: 10
+INFO:root:Row is provided by: 11
+INFO:root:Row is provided by: 12
+INFO:root:Row is provided by: 13
+INFO:root:Row is provided by: 14
+INFO:root:Row is provided by: 15
+INFO:root:Row is provided by: 16
+INFO:root:Row is provided by: 17
+INFO:root:Row is provided by: 18
+INFO:root:Row is provided by: 19
+INFO:root:Row is provided by: 20
+INFO:root:Row is provided by: 21
+INFO:root:Row is provided by: 22
+INFO:root:Row is provided by: 23
+INFO:root:Row is provided by: 24
+INFO:root:Solving the linear system.
+Grid Cell I: 0 and J: 0
+Calculated Integral: -45.73659632739661
+Actual Integral: -45.73659632739353
+Error:  3.083755473198835e-12
+Grid Cell I: 0 and J: 1
+Calculated Integral: -185.73659632740245
+Actual Integral: -185.73659632739353
+Error:  8.924416761146858e-12
+Grid Cell I: 0 and J: 2
+Calculated Integral: -177.73659632739833
+Actual Integral: -177.73659632739353
+Error:  4.803268893738277e-12
+Grid Cell I: 0 and J: 3
+Calculated Integral: -73.73659632739661
+Actual Integral: -73.73659632739353
+Error:  3.083755473198835e-12
+Grid Cell I: 0 and J: 4
+Calculated Integral: 39.26340367260941
+Actual Integral: 39.26340367260647
+Error:  2.9345414986892138e-12
+Grid Cell I: 1 and J: 0
+Calculated Integral: 130.85462176984336
+Actual Integral: 130.8546217698364
+Error:  6.963318810448982e-12
+Grid Cell I: 1 and J: 1
+Calculated Integral: 113.85462176984119
+Actual Integral: 113.85462176983638
+Error:  4.803268893738277e-12
+Grid Cell I: 1 and J: 2
+Calculated Integral: -63.14537823016528
+Actual Integral: -63.145378230163615
+Error:  1.6626700016786344e-12
+Grid Cell I: 1 and J: 3
+Calculated Integral: 122.85462176984062
+Actual Integral: 122.85462176983638
+Error:  4.234834705130197e-12
+Grid Cell I: 1 and J: 4
+Calculated Integral: 1.8546217698362568
+Actual Integral: 1.8546217698363847
+Error:  1.2789769243681803e-13
+Grid Cell I: 2 and J: 0
+Calculated Integral: -21.975286416664062
+Actual Integral: -21.97528641666233
+Error:  1.7337242752546445e-12
+Grid Cell I: 2 and J: 1
+Calculated Integral: -17.97528641666465
+Actual Integral: -17.97528641666233
+Error:  2.3234747459355276e-12
+Grid Cell I: 2 and J: 2
+Calculated Integral: -1.9752864166625166
+Actual Integral: -1.9752864166623283
+Error:  1.8829382497642655e-13
+Grid Cell I: 2 and J: 3
+Calculated Integral: 105.02471358334068
+Actual Integral: 105.02471358333767
+Error:  3.0127011996228248e-12
+Grid Cell I: 2 and J: 4
+Calculated Integral: -7.97528641666359
+Actual Integral: -7.975286416662328
+Error:  1.262101534393878e-12
+Grid Cell I: 3 and J: 0
+Calculated Integral: -65.83824802449591
+Actual Integral: -65.83824802449048
+Error:  5.4285465012071654e-12
+Grid Cell I: 3 and J: 1
+Calculated Integral: 99.16175197551274
+Actual Integral: 99.16175197550952
+Error:  3.225864020350855e-12
+Grid Cell I: 3 and J: 2
+Calculated Integral: -57.838248024493055
+Actual Integral: -57.83824802449048
+Error:  2.5721647034515627e-12
+Grid Cell I: 3 and J: 3
+Calculated Integral: -0.8382480244906896
+Actual Integral: -0.8382480244904826
+Error:  2.0694557179012918e-13
+Grid Cell I: 3 and J: 4
+Calculated Integral: 151.16175197551735
+Actual Integral: 151.1617519755095
+Error:  7.844391802791506e-12
+Grid Cell I: 4 and J: 0
+Calculated Integral: 27.751627812523758
+Actual Integral: 27.751627812523594
+Error:  1.6342482922482304e-13
+Grid Cell I: 4 and J: 1
+Calculated Integral: 145.75162781252993
+Actual Integral: 145.7516278125236
+Error:  6.338041202980094e-12
+Grid Cell I: 4 and J: 2
+Calculated Integral: -18.24837218747819
+Actual Integral: -18.248372187476406
+Error:  1.7834622667578515e-12
+Grid Cell I: 4 and J: 3
+Calculated Integral: -4.2483721874768525
+Actual Integral: -4.248372187476406
+Error:  4.46753745109163e-13
+Grid Cell I: 4 and J: 4
+INFO:root:Calculation of the new grid
+Calculated Integral: 4.7516278125229245
+Actual Integral: 4.751627812523594
+Error:  6.696865284538944e-13
+INFO:root:Finish calculation of the new grid
+DEBUG:root:Calculating Integral for Index 0 and index 0
+DEBUG:root:Calculating Integral for Index 0 and index 1
+DEBUG:root:Calculating Integral for Index 0 and index 2
+DEBUG:root:Calculating Integral for Index 0 and index 3
+DEBUG:root:Calculating Integral for Index 0 and index 4
+DEBUG:root:Calculating Integral for Index 1 and index 0
+DEBUG:root:Calculating Integral for Index 1 and index 1
+DEBUG:root:Calculating Integral for Index 1 and index 2
+DEBUG:root:Calculating Integral for Index 1 and index 3
+DEBUG:root:Calculating Integral for Index 1 and index 4
+DEBUG:root:Calculating Integral for Index 2 and index 0
+DEBUG:root:Calculating Integral for Index 2 and index 1
+DEBUG:root:Calculating Integral for Index 2 and index 2
+DEBUG:root:Calculating Integral for Index 2 and index 3
+DEBUG:root:Calculating Integral for Index 2 and index 4
+DEBUG:root:Calculating Integral for Index 3 and index 0
+DEBUG:root:Calculating Integral for Index 3 and index 1
+DEBUG:root:Calculating Integral for Index 3 and index 2
+DEBUG:root:Calculating Integral for Index 3 and index 3
+DEBUG:root:Calculating Integral for Index 3 and index 4
+DEBUG:root:Calculating Integral for Index 4 and index 0
+DEBUG:root:Calculating Integral for Index 4 and index 1
+DEBUG:root:Calculating Integral for Index 4 and index 2
+DEBUG:root:Calculating Integral for Index 4 and index 3
+DEBUG:root:Calculating Integral for Index 4 and index 4
+INFO:root:Calculating the two dimensional integral constrained function.
+INFO:root:Row is provided by: 0
+INFO:root:Row is provided by: 1
+INFO:root:Row is provided by: 2
+INFO:root:Row is provided by: 3
+INFO:root:Row is provided by: 4
+INFO:root:Row is provided by: 5
+INFO:root:Row is provided by: 6
+INFO:root:Row is provided by: 7
+INFO:root:Row is provided by: 8
+INFO:root:Row is provided by: 9
+INFO:root:Row is provided by: 10
+INFO:root:Row is provided by: 11
+INFO:root:Row is provided by: 12
+INFO:root:Row is provided by: 13
+INFO:root:Row is provided by: 14
+INFO:root:Row is provided by: 15
+INFO:root:Row is provided by: 16
+INFO:root:Row is provided by: 17
+INFO:root:Row is provided by: 18
+INFO:root:Row is provided by: 19
+INFO:root:Row is provided by: 20
+INFO:root:Row is provided by: 21
+INFO:root:Row is provided by: 22
+INFO:root:Row is provided by: 23
+INFO:root:Row is provided by: 24
+INFO:root:Solving the linear system.
+Grid Cell I: 0 and J: 0
+Calculated Integral: -20.60508688488724
+Actual Integral: -20.605086884886532
+Error:  7.069900220812997e-13
+Grid Cell I: 0 and J: 1
+Calculated Integral: -55.60508688488603
+Actual Integral: -55.60508688488653
+Error:  5.044853423896711e-13
+Grid Cell I: 0 and J: 2
+Calculated Integral: -170.60508688489355
+Actual Integral: -170.60508688488653
+Error:  7.02016222930979e-12
+Grid Cell I: 0 and J: 3
+Calculated Integral: -35.60508688488672
+Actual Integral: -35.60508688488653
+Error:  1.8474111129762605e-13
+Grid Cell I: 0 and J: 4
+Calculated Integral: 79.39491311511811
+Actual Integral: 79.39491311511347
+Error:  4.646949491871055e-12
+Grid Cell I: 1 and J: 0
+Calculated Integral: 34.791000807901206
+Actual Integral: 34.79100080789948
+Error:  1.7266188478970435e-12
+Grid Cell I: 1 and J: 1
+Calculated Integral: -97.20899919210382
+Actual Integral: -97.20899919210052
+Error:  3.296918293926865e-12
+Grid Cell I: 1 and J: 2
+Calculated Integral: -40.208999192097416
+Actual Integral: -40.20899919210052
+Error:  3.105071755271638e-12
+Grid Cell I: 1 and J: 3
+Calculated Integral: -128.2089991921038
+Actual Integral: -128.20899919210052
+Error:  3.268496584496461e-12
+Grid Cell I: 1 and J: 4
+Calculated Integral: 70.79100080790488
+Actual Integral: 70.79100080789948
+Error:  5.4001247917767614e-12
+Grid Cell I: 2 and J: 0
+Calculated Integral: 116.97608117914437
+Actual Integral: 116.97608117913828
+Error:  6.0964566728216596e-12
+Grid Cell I: 2 and J: 1
+Calculated Integral: 64.97608117914015
+Actual Integral: 64.97608117913828
+Error:  1.8758328224066645e-12
+Grid Cell I: 2 and J: 2
+Calculated Integral: -67.02391882086289
+Actual Integral: -67.02391882086172
+Error:  1.1652900866465643e-12
+Grid Cell I: 2 and J: 3
+Calculated Integral: -103.02391882086386
+Actual Integral: -103.02391882086172
+Error:  2.1316282072803006e-12
+Grid Cell I: 2 and J: 4
+Calculated Integral: -104.02391882086835
+Actual Integral: -104.02391882086172
+Error:  6.622258297284134e-12
+Grid Cell I: 3 and J: 0
+Calculated Integral: -102.76464267587745
+Actual Integral: -102.76464267586752
+Error:  9.9333874459262e-12
+Grid Cell I: 3 and J: 1
+Calculated Integral: 108.2353573241358
+Actual Integral: 108.23535732413248
+Error:  3.325340003357269e-12
+Grid Cell I: 3 and J: 2
+Calculated Integral: -93.76464267587144
+Actual Integral: -93.76464267586752
+Error:  3.922195901395753e-12
+Grid Cell I: 3 and J: 3
+Calculated Integral: 103.23535732413744
+Actual Integral: 103.23535732413248
+Error:  4.959588295605499e-12
+Grid Cell I: 3 and J: 4
+Calculated Integral: 117.23535732413724
+Actual Integral: 117.23535732413248
+Error:  4.760636329592671e-12
+Grid Cell I: 4 and J: 0
+Calculated Integral: 60.8624708031051
+Actual Integral: 60.862470803101246
+Error:  3.851141627819743e-12
+Grid Cell I: 4 and J: 1
+Calculated Integral: 84.86247080310577
+Actual Integral: 84.86247080310125
+Error:  4.519051799434237e-12
+Grid Cell I: 4 and J: 2
+Calculated Integral: -81.13752919690108
+Actual Integral: -81.13752919689875
+Error:  2.3305801732931286e-12
+Grid Cell I: 4 and J: 3
+Calculated Integral: -124.13752919690748
+Actual Integral: -124.13752919689875
+Error:  8.72546479513403e-12
+Grid Cell I: 4 and J: 4
+Calculated Integral: 125.86247080310848
+INFO:root:Calculation of the new grid
+Actual Integral: 125.86247080310125
+Error:  7.23332505003782e-12
 INFO:root:Finish calculation of the new grid
 
 
-Ran 1 test in 188.813s
+Ran 2 tests in 87.721s
 
 OK
 
