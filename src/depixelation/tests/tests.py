@@ -16,9 +16,5 @@ class TestDepixelation(unittest.TestCase):
     #def test_pixelation_without_boundary_and_random_data_multiple(self):
     #    depixelation_with_boundary_correction_random_data_multiple()
 
-
-
-
-
 if __name__ == '__main__':
     unittest.main()
