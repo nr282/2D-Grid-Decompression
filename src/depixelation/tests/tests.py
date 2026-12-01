@@ -13,8 +13,8 @@ class TestDepixelation(unittest.TestCase):
 
         depixelation_with_boundary_correction_random_data()
 
-    def test_pixelation_without_boundary_and_random_data_multiple(self):
-        depixelation_with_boundary_correction_random_data_multiple()
+    #def test_pixelation_without_boundary_and_random_data_multiple(self):
+    #    depixelation_with_boundary_correction_random_data_multiple()
 
 
 

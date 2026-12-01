@@ -179,6 +179,9 @@ def depixelation_with_boundary_correction_random_data():
     engine = DepixelationEngine("depixelate", 10)
     new_image = engine.depixelate(img, verification=True)
 
+    np.savetxt("random_data_image_original.txt", sub_image[:,:,0])
+    np.savetxt("random_data_image_expanded.txt", new_image[:,:,0])
+
     return new_image
 
 
