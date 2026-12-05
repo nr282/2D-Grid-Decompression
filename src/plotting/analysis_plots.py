@@ -35,7 +35,7 @@ def plot_in_2D_original():
     plt.title("Decompression of 2D Grid \n Application to Real Time Image Upscaling")
     plt.xlabel("x")
     plt.ylabel("y")
-
+    plt.savefig("../random_data_image_complete_original.png")
     plt.show()
 
 def plot_in_2D_expanded():
@@ -66,7 +66,7 @@ def plot_in_2D_expanded():
     plt.title("Decompression of 2D Grid \n Application to Real Time Image Upscaling")
     plt.xlabel("x")
     plt.ylabel("y")
-
+    plt.savefig("../random_data_image_complete_expanded.png")
     plt.show()
 
 
