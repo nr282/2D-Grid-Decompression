@@ -22,10 +22,6 @@ def plot_in_2D_original():
     surf = ax.plot_surface(X, Y, Z, cmap="coolwarm",
                            linewidth=0, antialiased=False)
 
-    import pdb
-    pdb.set_trace()
-
-
 
     # Customize the z axis.
     ax.set_zlim(0, Z.max())
