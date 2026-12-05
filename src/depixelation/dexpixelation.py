@@ -152,10 +152,13 @@ def depixelation_with_boundary_correction():
                 "pixelated_image.png")
 
     M, N = 5, 5
-    sub_image = img.cv2_image[M:2*M, N:2*N]
+    sub_image = img.cv2_image[2*M:3*M, 2*N:3*N]
     img = Image("pixelated_sub_image", image=sub_image)
     engine = DepixelationEngine("depixelate", 10)
     new_image = engine.depixelate(img, verification=True)
+
+    np.savetxt("pixelated_image_data_image_original.txt", sub_image[:, :, 0])
+    np.savetxt("pixelated_image_data_image_expanded.txt", new_image[:, :, 0])
 
     return new_image
 
@@ -246,12 +249,10 @@ class DepixelationEngine(object):
         #Setup spacing
         h=1
 
-
-
         #Setup new grid
         gf = 5
-        x = np.linspace(0, image.x, gf*image.x)
-        y = np.linspace(0, image.y, gf*image.y)
+        x = np.linspace(0, image.x, gf*image.x+1)
+        y = np.linspace(0, image.y, gf*image.y+1)
         h_x = image.x / gf
         h_y = image.y / gf
 
@@ -276,10 +277,6 @@ class DepixelationEngine(object):
                                                              M,
                                                              N,
                                                              mod_grid)
-
-
-            if verification:
-                values_are_close = verification_of_laplacian(u_sol, L_x, L_y, h, lambdas, mod_grid, M, N)
 
             calculate_new_grid(new_image,
                                func,

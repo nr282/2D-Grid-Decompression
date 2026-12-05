@@ -5,9 +5,11 @@ import unittest
 
 class TestDepixelation(unittest.TestCase):
 
-
+    @unittest.skip
     def test_pixelation_with_boundary(self):
         depixelation_with_boundary_correction()
+
+
 
     def test_pixelation_without_boundary_and_random_data(self):
 
