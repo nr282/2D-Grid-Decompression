@@ -32,7 +32,7 @@ def plot_in_2D_original():
     ax.zaxis.set_major_formatter('{x:.02f}')
 
     # Add a color bar which maps values to colors.
-    plt.title("Decompression of 2D Grid \n Application to Real Time Image Upscaling")
+    plt.title("Original 2D Grid - Unsmoothed")
     plt.xlabel("x")
     plt.ylabel("y")
     plt.savefig("../random_data_image_complete_original.png")
@@ -63,7 +63,7 @@ def plot_in_2D_expanded():
     ax.zaxis.set_major_formatter('{x:.02f}')
 
     # Add a color bar which maps values to colors.
-    plt.title("Decompression of 2D Grid \n Application to Real Time Image Upscaling")
+    plt.title("Decompression of 2D Original Grid - Smoothed")
     plt.xlabel("x")
     plt.ylabel("y")
     plt.savefig("../random_data_image_complete_expanded.png")
