@@ -188,24 +188,17 @@ def depixelation_with_boundary_correction_random_data():
     return new_image
 
 
-def depixelation_with_boundary_correction_random_data_multiple():
-    """
-    Goal is to randomize the data to be very complex and see if the
-    decompression techniques work well.
-    """
+def test_depixelate_complete_image():
 
     name = "pixelated_google_meet_image_of_colin"
-
-    # size of this image is very large.
     img = Image(name,
                 "pixelated_image.png")
+    engine = DepixelationEngine("depixelate", 10)
+    new_image = engine.dexpixelate_image(img,
+                                         verification=False)
 
-    for i in range(100):
-        M, N = 5, 5
-        sub_image = np.random.randint(0, 255, (M, N, 3))
-        img = Image("pixelated_sub_image", image=sub_image)
-        engine = DepixelationEngine("depixelate", 10)
-        new_image = engine.depixelate(img, verification=True)
+
+
 
 
 def calculate_new_grid(new_image,
@@ -234,11 +227,61 @@ class DepixelationEngine(object):
     def __init__(self, algo_name, grid_factor: int):
         self.algo_name = algo_name
 
-    def depixelate(self,
-                   image: Image,
-                   verification=False):
+    def dexpixelate_image(self,
+                          image: Image,
+                          verification: bool = False,
+                          gf=10,
+                          block_x=5,
+                          block_y=5):
+        """
+        An image comes in with certain dimensions in the grid.
+        The grid is provided by the incoming image.
+        Only a certain size grids can be solved.
+
+        One of the key problems seems to be the adjoining of the different elements
+
+
+        """
+
+        num_x, num_y = image.x, image.y
+        grid_m, grid_n = num_x // block_x, num_y // block_y
+
+        complete_img = np.zeros([grid_m*block_x*gf, grid_n*block_y*gf, 3])
+
+        for i in range(grid_m):
+            for j in range(grid_n):
+                start_x = i * block_x
+                end_x = (i+1) *block_x
+                start_y = j * block_y
+                end_y = (j+1) *block_y
+
+                image_arr = image.get_cv2_image()
+                sub_image = image_arr[start_x:end_x, start_y:end_y]
+                sub_img = Image("small_pixelated_image",
+                                image=sub_image)
+
+                new_image = self.depixelate_sub_image(sub_img,
+                                                    verification,
+                                                    gf=gf,
+                                                    border=False)
+
+                complete_img[i*block_x*gf:(i+1)*block_x*gf, j*block_y*gf:(j+1)*block_y*gf, :] = new_image
+
+
+        import pdb
+        pdb.set_trace()
+
+
+    def depixelate_sub_image(self,
+                       sub_image: Image,
+                       verification=False,
+                       gf=10,
+                       border=True):
         """
         Depixelates the image.
+
+        #TODO: There is slight issue with whether to include the border
+        #TODO:
 
         """
 
@@ -250,26 +293,30 @@ class DepixelationEngine(object):
         h=1
 
         #Setup new grid
-        gf = 5
-        x = np.linspace(0, image.x, gf*image.x+1)
-        y = np.linspace(0, image.y, gf*image.y+1)
-        h_x = image.x / gf
-        h_y = image.y / gf
+        if border:
+            x = np.linspace(0, sub_image.x, gf*sub_image.x+1)
+            y = np.linspace(0, sub_image.y, gf*sub_image.y+1)
+        else:
+            x = np.linspace(0, sub_image.x, gf * sub_image.x)
+            y = np.linspace(0, sub_image.y, gf * sub_image.y)
+
+        h_x = sub_image.x / gf
+        h_y = sub_image.y / gf
 
         #Num Channels
-        num = image.channels
+        num = sub_image.channels
 
         #Setup memory for new image.
         new_image = np.zeros((x.size, y.size, num), dtype=np.float32)
 
 
         for ch in range(num):
-            grid = image.get_cv2_image()[:, :, ch]
+            grid = sub_image.get_cv2_image()[:, :, ch]
             func, mod_grid = calculate_laplace_and_grid(grid, h, M, N)
 
 
-            L_x = image.x * h
-            L_y = image.y * h
+            L_x = sub_image.x * h
+            L_y = sub_image.y * h
 
             u_sol, lambdas = create_two_dimensional_function(h,
                                                              L_x,
