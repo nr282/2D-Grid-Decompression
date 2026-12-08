@@ -223,7 +223,7 @@ def calculate_new_grid(new_image,
         for j, val_y in enumerate(y):
             func_quad = calculate_double_integral(func, val_x, val_x + h_x, val_y, val_y + h_y, method="quick")
             u_sol_quad = calculate_double_integral(u_sol, val_x, val_x + h_x, val_y, val_y + h_y, method="quick")
-            new_image[i, j, ch] = func_quad + u_sol_quad
+            new_image[j, i, ch] = func_quad + u_sol_quad
 
     logging.info(f"Finish calculation of the new grid")
     return new_image

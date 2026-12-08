@@ -77,9 +77,6 @@ def create_two_dimensional_function(h: float,
        m    [............n..............]
             [............n..............]
 
-    TODO: Lots of this can be precomputed.
-    TODO: Look to refactor this function.
-
     """
 
     logging.info("Calculating the two dimensional integral constrained function.")

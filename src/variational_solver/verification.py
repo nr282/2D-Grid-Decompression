@@ -27,9 +27,6 @@ def verification_of_laplacian(func: Callable[[float, float], float],
     """
     Verification of the func Callable.
 
-    TODO: We need to ensure that the integrals line up.
-    TODO:
-
     :param fun:
     :return:
     """
