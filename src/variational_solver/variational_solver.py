@@ -7,15 +7,6 @@ from functools import cache
 import logging
 
 
-class MatrixManager(object):
-    """
-    Matrix Manager to handle fast loading of already developed matrix.
-
-    """
-
-    def __init__(self, m, n):
-        pass
-
 @cache
 def integral_sin(z, h, m, L):
     return L * (math.cos((np.pi * h * m * z)/L) - math.cos((np.pi * h * m * (z+1)) /L)) / (np.pi * m)

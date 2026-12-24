@@ -176,11 +176,11 @@ def depixelation_with_boundary_correction_random_data():
     img = Image(name,
                 "pixelated_image.png")
 
-    M, N = 5, 5
+    M, N = 20, 20
     sub_image = np.random.randint(0, 255, (M, N, 3))
     img = Image("pixelated_sub_image", image=sub_image)
     engine = DepixelationEngine("depixelate", 10)
-    new_image = engine.depixelate(img, verification=True)
+    new_image = engine.depixelate_sub_image(img, verification=True)
 
     np.savetxt("random_data_image_original.txt", sub_image[:,:,0])
     np.savetxt("random_data_image_expanded.txt", new_image[:,:,0])
@@ -250,6 +250,7 @@ class DepixelationEngine(object):
 
         for i in range(grid_m):
             for j in range(grid_n):
+                logging.info(f"Processing block {i} and block {j} out of grid m {grid_m} and n {grid_n}")
                 start_x = i * block_x
                 end_x = (i+1) *block_x
                 start_y = j * block_y
@@ -268,9 +269,6 @@ class DepixelationEngine(object):
                 complete_img[i*block_x*gf:(i+1)*block_x*gf, j*block_y*gf:(j+1)*block_y*gf, :] = new_image
 
 
-        import pdb
-        pdb.set_trace()
-
 
     def depixelate_sub_image(self,
                        sub_image: Image,
@@ -279,10 +277,6 @@ class DepixelationEngine(object):
                        border=True):
         """
         Depixelates the image.
-
-        #TODO: There is slight issue with whether to include the border
-        #TODO:
-
         """
 
         # Frequencies for the transform.
