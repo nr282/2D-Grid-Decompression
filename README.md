@@ -12,7 +12,9 @@ The function of moving from the continuous domain to the aggregated domain can b
 
 # Decompression
 
-An inverse of this compression is required. This repository provides provides the minimal energy decompression.
+An inverse of this compression is required. 
+
+This repository provides provides the minimal energy decompression of the 2D array into a function representing the continuous domain.
 
 
 
