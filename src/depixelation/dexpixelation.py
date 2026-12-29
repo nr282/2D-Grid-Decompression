@@ -1,20 +1,6 @@
 """
 Code runs the de-pixelation pipeline on the relevant images.
 
-Formulation:
-------------
-
-0. Setup:  Add setup of the original problem.
-1. Step 1: Formulate the Laplace Problem: grid + boundary.
-2. Step 2: Pass the Problem (grid + boundary) to Laplace Equation Solver
-3. Step 3: Solve the Laplace Equation, returns a callable.
-4. Step 4: Pass the solution, a callable to the problem modifier.
-5. Step 5: Modify the problem
-6. Step 6: Pass modified problem to Calculus of Variations Solver (solver uses Dirichlet Boundary Conditions)
-7. Step 7: Pass the problem to the Poisson Solver with zero boundary.
-8. Step 8: Solve the Poisson Equation with zero boundary.
-9. Step 9: Solution gets verified for solution of the integral constraints.
-
 """
 
 
@@ -75,7 +61,7 @@ class Image(object):
         self.size = self.cv2_image.size
 
     def _load_image(self):
-        actual_path = os.path.join(os.getcwd(), "image", self.image_path)
+        actual_path = os.path.join(os.getcwd(), "src", "image", self.image_path)
         if os.path.exists(actual_path):
             self.cv2_image = cv2.imread(actual_path)
         else:
@@ -198,9 +184,6 @@ def test_depixelate_complete_image():
                                          verification=False)
 
 
-
-
-
 def calculate_new_grid(new_image,
                        func,
                        u_sol,
@@ -250,7 +233,6 @@ class DepixelationEngine(object):
 
         for i in range(grid_m):
             for j in range(grid_n):
-                logging.info(f"Processing block {i} and block {j} out of grid m {grid_m} and n {grid_n}")
                 start_x = i * block_x
                 end_x = (i+1) *block_x
                 start_y = j * block_y
