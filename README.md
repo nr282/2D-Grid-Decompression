@@ -28,7 +28,7 @@ There are two solvers (1) Laplace Equation Solver and (2) Variational Solver. Th
 
 # Authors
 
-Nathaniel Rogalskyj 
+Nathaniel Rogalskyj has a Bachelors degree in Computer Science and Mathematics from Cornell. He has previously worked in research roles at Amazon Web Services and SIG. 
 
 
 
