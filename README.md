@@ -10,7 +10,7 @@ $$I(i,j) = x \in \[i * h,(i+1) * h\], y \in \[j * h,(j+1) * h\]$$
 
 $I(i,j)$ can be thought of as a grid cell of a 2D Euclidean Domain. 
 
-$$arr(i,j) = \int_{i*h}^{(i+1)*h} \int_{j*h}^{(j+1)*h} u(x,y) dxdy$$
+$$arr(i,j) = \int_{i * h}^{(i+1) * h} \int_{j * h}^{(j+1) * h} u(x,y) dxdy$$
 
 The function of moving from the continuous domain to the aggregated domain can be thought of as a compression. 
 
