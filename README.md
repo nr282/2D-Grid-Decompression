@@ -6,7 +6,7 @@ One of the major data structures in Computer Science is a 2D array, arr.
 
 2D arrays often represent a continuous domain, where an element $arr[i,j]$ of the array is an average or aggregation of a corresponding continuous domain element:
 
-$$I(i,j) = x \in [i*h,(i+1)*h], y \in [j*h,(j+1)*h]$$
+$$I(i,j) = x \in \[i*h,(i+1)*h\], y \in \[j*h,(j+1)*h\]$$
 
 $I(i,j)$ can be thought of as a grid cell of a 2D Euclidean Domain. 
 
