@@ -2,7 +2,7 @@
 
 # Setup
 
-One of the major data structures in Computer Science is a 2D array, arr. 
+One of the major data structures in Computer Science is a 2D array. A 2D array can be represented by arr[i,j].
 
 2D arrays often represent a continuous domain, where an element $arr[i,j]$ of the array is an average or aggregation of a corresponding continuous domain element:
 
