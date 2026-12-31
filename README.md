@@ -17,10 +17,8 @@ This repository provides provides the minimal energy decompression of the 2D arr
 # How To Use 
 
 There are two solvers (1) Laplace Equation Solver and (2) Variational Solver. The major files are: 
-
-- First item
-- Second item
-- Third item
+- Variational Solver: src/variational_solver/variational_solver.py
+- Laplace Solver: src/laplace_solver/laplace_solver.py
 
 
 
