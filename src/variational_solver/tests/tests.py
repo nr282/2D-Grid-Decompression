@@ -27,7 +27,7 @@ def test_create_two_dimensional_function_with_random_data():
 
     func = lambda x, y: 0.0
     # Verification of the two d function.
-    values_are_close = verification_of_laplacian(u, L_x, L_y, h, lambdas, func, grid, M, N)
+    values_are_close = verification_of_laplacian(u, L_x, L_y, h, lambdas, grid, func, M, N)
     return values_are_close
 
 
