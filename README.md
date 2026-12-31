@@ -16,12 +16,11 @@ This repository provides provides the minimal energy decompression of the 2D arr
 
 # How To Use 
 
-There are two solvers (1) Laplace Equation Solver and (2) Variational Solver. 
+There are two solvers (1) Laplace Equation Solver and (2) Variational Solver. The major files are: 
 
-##### The Variational Solver can be called via: create_two_dimensional_function.
-
-##### An example of the a call can be found in variational_solver/tests/tests.py 
-##### There is a function in test_create_two_dimensional_function_with_random_data.
+- First item
+- Second item
+- Third item
 
 
 
