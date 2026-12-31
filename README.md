@@ -14,6 +14,16 @@ An inverse of this compression is required.
 
 This repository provides provides the minimal energy decompression of the 2D array into a function representing the continuous domain.
 
+# How To Use 
+
+There are two solvers (1) Laplace Equation Solver and (2) Variational Solver. 
+
+The Variational Solver can be called via: create_two_dimensional_function.
+
+An example of the a call can be found in variational_solver/tests/tests.py in test_create_two_dimensional_function_with_random_data.
+
+
+
 
 
 
