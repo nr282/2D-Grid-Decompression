@@ -26,6 +26,10 @@ There are two solvers (1) Laplace Equation Solver and (2) Variational Solver. Th
 - Variational Solver: src/variational_solver/variational_solver.py
 - Laplace Solver: src/laplace_solver/laplace_solver.py
 
+# Authors
+
+Nathaniel Rogalskyj 
+
 
 
 
