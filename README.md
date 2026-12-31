@@ -6,7 +6,7 @@ One of the major data structures in Computer Science is a 2D array, arr. 2D arra
 
 $I(i,j)$ can be thought of as a grid cell of a 2D Euclidean Domain. 
 
-$$arr(i,j) = \int_{i*h}^{(i+1)*h}\int_{j*h}^{(j+1)*h} u(x,y) dxdy$$
+$$arr(i,j) = \int_{i*h}^{(i+1)*h} \int_{j*h}^{(j+1)*h} u(x,y) dxdy$$
 
 The function of moving from the continuous domain to the aggregated domain can be thought of as a compression. 
 
